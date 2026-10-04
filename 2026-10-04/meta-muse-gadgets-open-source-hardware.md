@@ -5,9 +5,12 @@ date: 2026-10-04
 author: Kirsten Korosec
 layout: post
 permalink: /2026-10-04/meta-muse-gadgets-open-source-hardware.html
+image: /2026-10-04/og-meta-muse-gadgets-open-source-hardware.png
 ---
 
 <div class="hero-badge">AI News · 2026-10-04</div>
+
+![](/ai-articles/2026-10-04/og-meta-muse-gadgets-open-source-hardware.png)
 
 **原文連結：** [Meta wants your next gadget to be Muse-infused](https://techcrunch.com/2026/10/02/meta-wants-you-to-build-your-own-muse-gadget/)
 
