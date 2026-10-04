@@ -25,7 +25,7 @@ image: /2026-10-04/og-meta-muse-gadgets-open-source-hardware.png
 
 <div class="sep">· · ·</div>
 
-Meta 的個人 AI 代理 Muse 可以替使用者訂旅遊、填表單和購物，已經受到大眾歡迎；Meta 最近推出的一項副專案，則可能特別吸引喜歡動手做的玩家與駭客。
+Meta 的個人 AI 代理 Muse 可以替使用者訂旅遊、填表單和購物，已經[受到大眾歡迎](https://techcrunch.com/2026/09/21/metas-muse-is-outpacing-chatgpts-early-mobile-launch/)；Meta 最近推出的一項副專案，則可能特別吸引喜歡動手做的玩家與駭客。
 
 週五，Meta 推出 [Muse Gadgets](https://gadgets.muse.ai/)，這個開源專案讓開發者打造自己的硬體，並把它連接到 Muse。
 
@@ -39,9 +39,15 @@ Meta 也為使用者建立了 Discord 頻道，提供支援。
 
 Friedman 表示，Meta 實際製作了 5,000 台 Home Link，並將趁數量有限時免費送給 Muse 訂閱者。考量到 Friedman 的 Home Link 貼文在幾個小時內就獲得近 30,000 次瀏覽，這批免費裝置可能早已被搶光。他說 Home Link 預計幾週內就會開始出貨。
 
-Muse Gadgets 或許不會吸引所有人，但它很符合 Meta 的全力押注方向：讓 Muse 不再只是獨立的聊天機器人。Meta 不只想把 Muse 推向一般消費者，也正積極爭取小型企業與大型企業。
+Muse Gadgets 或許不會吸引所有人，但它很符合 Meta 的全力押注方向：讓 Muse 不再只是獨立的聊天機器人。Meta 不只想把 Muse 推向一般消費者，也正積極爭取[小型企業](https://techcrunch.com/2026/09/29/meta-is-expanding-its-ai-agent-muse-to-small-businesses/)與大型企業。
 
 本週稍早，Meta 推出 Muse for Small Business，這項服務在用量限制內免費，並可連接 Shopify、Dropbox 和 Slack 等工具。Meta 也成立了新的業務部門 Meta Enterprise Platform，協助公司向企業客戶推廣 AI 產品。
+
+讀者透過本文中的連結購買商品時，TechCrunch 可能會獲得少量佣金；這不影響其編採獨立性。
+
+作者簡介：Kirsten Korosec 是記者與編輯，十多年來報導交通運輸的未來，題材涵蓋電動車、自動駕駛車、城市空中交通與車載科技。她目前是 TechCrunch 交通運輸編輯，也是 TechCrunch《Equity》Podcast 的共同主持人；她同時是 Podcast《The Autonocast》的共同創辦人與共同主持人。她過去曾為 Fortune、《The Verge》、Bloomberg、《MIT Technology Review》和 CBS Interactive 撰稿。
+
+如需聯絡 Kirsten 或查證是否為她本人聯繫，可寄信至 kirsten.korosec@techcrunch.com，或透過 Signal 傳送加密訊息給 kkorosec.07。
 
 <div class="sep">· · ·</div>
 
