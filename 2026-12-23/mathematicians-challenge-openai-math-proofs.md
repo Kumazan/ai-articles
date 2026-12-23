@@ -5,9 +5,12 @@ date: 2026-12-23
 author: Robert Hart（The Verge）
 layout: post
 permalink: /2026-12-23/mathematicians-challenge-openai-math-proofs.html
+image: /2026-12-23/og-mathematicians-challenge-openai-math-proofs.png
 ---
 
 <div class="hero-badge">The Verge · 2026-12-23</div>
+
+![](/ai-articles/2026-12-23/og-mathematicians-challenge-openai-math-proofs.png)
 
 **原文連結：** [Mathematicians challenge OpenAI to show its receipts](https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize)
 
