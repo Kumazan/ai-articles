@@ -5,9 +5,12 @@ date: 2026-12-23
 author: Tejas Kumar
 layout: post
 permalink: /2026-12-23/llm-judge-rag-eval-debugging.html
+image: /2026-12-23/og-llm-judge-rag-eval-debugging.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-23</div>
+
+![](/ai-articles/2026-12-23/og-llm-judge-rag-eval-debugging.png)
 
 **原文連結：** [Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship](https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/)
 
