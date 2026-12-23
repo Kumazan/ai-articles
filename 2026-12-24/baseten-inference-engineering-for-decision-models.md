@@ -5,9 +5,12 @@ date: 2026-12-24
 author: Philip Kiely, Michael Feil (Baseten)
 layout: post
 permalink: /2026-12-24/baseten-inference-engineering-for-decision-models.html
+image: /2026-12-24/og-baseten-inference-engineering-for-decision-models.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-24</div>
+
+![](/ai-articles/2026-12-24/og-baseten-inference-engineering-for-decision-models.png)
 
 **原文連結：** [Inference engineering for decision models](https://www.baseten.co/blog/inference-engineering-for-decision-models/)
 
