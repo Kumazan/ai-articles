@@ -5,9 +5,12 @@ date: 2026-12-24
 author: News from Google Team（專訪 Melvin Johnson）
 layout: post
 permalink: /2026-12-24/google-gemini-back-to-the-frontier.html
+image: /2026-12-24/og-google-gemini-back-to-the-frontier.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-24</div>
+
+![](/ai-articles/2026-12-24/og-google-gemini-back-to-the-frontier.png)
 
 **原文連結：** [How we got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/)
 
