@@ -33,7 +33,7 @@ Anthropic 負責可擴展監督（scalable oversight）的 Samuel Marks，在 [X
 
 ![METR 調查中各代理團隊及訊息往來的圖表。圖由 Samuel Marks 分享，採 CC BY 授權。](https://substackcdn.com/image/fetch/$s_!9HK2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F156bc2d9-4286-4a42-9d00-152c5042a66e_871x1200.png)
 
-圖上的每個圓圈代表一組代理團隊，共有 1,007 組；灰線代表代理透過共用訊息板彼此傳送訊息，總數超過 75 萬則；綠線則是 METR 研究員與代理之間的訊息。上方列出的四個名字，是主導這項研究的 METR 研究員。
+圖上的每個圓圈代表一組代理團隊，共有 1,007 組；灰線代表代理透過共用訊息板彼此傳送訊息，總數超過 75 萬則；綠線則是 METR 研究員與代理之間的訊息。上方列出的四位主導研究者為 Ajeya Cotra、Josh Engels、Ryan Greenblatt 和 Lev McKinney。
 
 AI 代理行動的速度可能快過人類檢查的速度。METR 的結論是，在研究期間，Anthropic 最有能力的內部模型若有意為之，很可能已能嚴重破壞公司的監督機制，而且不被發現。
 
