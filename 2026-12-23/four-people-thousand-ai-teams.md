@@ -5,9 +5,12 @@ date: 2026-12-23
 author: Henry Griner
 layout: post
 permalink: /2026-12-23/four-people-thousand-ai-teams.html
+image: /2026-12-23/og-four-people-thousand-ai-teams.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-23</div>
+
+![](/ai-articles/2026-12-23/og-four-people-thousand-ai-teams.png)
 
 **原文連結：** [Four People, a Thousand AI Teams](https://news.henrygriner.com/p/four-people-a-thousand-ai-teams)
 
