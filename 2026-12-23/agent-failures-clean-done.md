@@ -5,9 +5,12 @@ date: 2026-12-23
 author: Dillip Chowdary（Tech Bytes）
 layout: post
 permalink: /2026-12-23/agent-failures-clean-done.html
+image: /2026-12-23/og-agent-failures-clean-done.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-23</div>
+
+![](/ai-articles/2026-12-23/og-agent-failures-clean-done.png)
 
 **原文連結：** [Two-thirds of failed agent runs end with a clean “done.”](https://techbytes.app/posts/two-thirds-of-failed-agent-runs-end-with-a-clean/)
 
