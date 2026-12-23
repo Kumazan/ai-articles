@@ -5,9 +5,12 @@ date: 2026-12-23
 author: OpenAI
 layout: post
 permalink: /2026-12-23/openai-voyager-gpt-ada-frontier-capabilities.html
+image: /2026-12-23/og-openai-voyager-gpt-ada-frontier-capabilities.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-23</div>
+
+![](/ai-articles/2026-12-23/og-openai-voyager-gpt-ada-frontier-capabilities.png)
 
 **原文連結：** [Introducing OpenAI Voyager](https://openai.com/index/voyager/)
 
@@ -50,7 +53,7 @@ OpenAI 以模擬中每個時脈週期完成的指令數，乘上估計最高時�
 
 GPU kernel 最佳化能讓既有硬體處理更多工作。OpenAI 表示，一組 GPT-Ada 代理在延遲大致相同的情況下，將 Codex 中 GPT-6.3 Astra 的吞吐量提升超過 30%。
 
-OpenAI 也把工作流程套用到 Moonshot AI 的 Kimi K3.1-Pro，分別在 NVIDIA GB300 NVL72（每個機架 72 張 GPU）與 AMD Instinct MI355X（每台伺服器 8 張 GPU）上進行測試。工程師只需提供 GPU 存取權和一個簡短的加速提示，模型便會協調多個代理平行實驗、重寫 GPU kernel，並調整多 GPU 排程，同時維持模型品質。
+幾個月前，OpenAI 曾記錄 GPT-5.6 Sol 如何改良推論服務軟體，並把效率提升帶給使用者與企業。這次，OpenAI 把工作流程套用到 Moonshot AI 的 Kimi K3.1-Pro，使用 AgentX 1.0 基準測試，將模型產出的程式碼與公開的最佳實作比較；測試平台分別是 NVIDIA GB300 NVL72（每個機架 72 張 GPU）與 AMD Instinct MI355X（每台伺服器 8 張 GPU）。工程師只需提供 GPU 存取權和一個簡短的加速提示，模型便會協調多個代理平行實驗、重寫 GPU kernel，並調整多 GPU 排程，同時維持模型品質。
 
 OpenAI 表示，經 SemiAnalysis 驗證的基準測試顯示，在特定生成速度要求下，GPT-Ada 撰寫的軟體可能讓同樣流量所需的硬體成本，從 1 億美元降至最低 2,800 萬美元。OpenAI 也稱，AMD 平台上的程式碼以每美元效能衡量，勝過最佳公開的 GB300 NVL72 實作；在 NVIDIA 平台上，當推論速度高於每位使用者每秒 300 個 token 時，也觀察到類似世代差距。公司正在訓練下一代模型，讓它能為 AMD MI455X 和 NVIDIA Vera Rubin 撰寫 kernel。
 
@@ -100,9 +103,9 @@ OpenAI 產品裡的模型會寫 JavaScript 呼叫工具，這種方式稱為程�
 
 工程師設定了兩個現有方案不易滿足的主要目標：安全的程序內執行，以降低防範惡意 JavaScript 的成本；以及可在任意暫停點建立細緻版本快照，避免程式等待時必須重新產生程式碼。工程師先定義設計、挑選測試，並要求引擎只能用不含標準函式庫或外部依賴的安全 Rust 撰寫。GPT-Ada 代理分工建造引擎並執行測試，工程師只偶爾提供指引。
 
-工程師用 88 則訊息、共 2,130 個字，讓引擎通過超過 98% 的符合性測試；本文所描述的所有產出合計使用 178 則訊息、4,157 個字。代理總共寫下超過 37.5 萬行非空白程式碼和測試，平均每個輸入提示詞的字數對應約 90 行經充分測試的程式碼。OpenAI 分享了互動式導覽，展示工程師提示內容和模型每一步打造出的成果。
+工程師用 88 則訊息、共 2,130 個字，讓引擎通過超過 98% 的符合性測試；本文所描述的所有產出合計使用 178 則訊息、4,157 個字。代理總共寫下超過 37.5 萬行非空白程式碼和測試，平均每個輸入提示詞的字數對應約 90 行經充分測試的程式碼。OpenAI 分享了[互動式導覽](https://voyager-javascript.openai.chatgpt.site/)，展示工程師提示內容和模型每一步打造出的成果。
 
-兩天內，平均約 70 個 GPT-Ada 代理同時協作，累積 3,000 個代理工作小時，並平均使用約 270 個 CPU 和超過 1 TiB 記憶體；工作程序累計消耗超過 12,000 vCPU 小時與近 50,000 RAM-GiB 小時。引擎 jillclimb 通過工程師挑選的近乎全部 JavaScript 測試；在 99,162 項測試中，通過率一路從 8% 提升到最後的 100%。OpenAI 特別註明，最終成果包含多款模型的工作，早期分數也是估計值。
+兩天內，平均約 70 個 GPT-Ada 代理同時協作，累積 3,000 個代理工作小時，並平均使用約 270 個 CPU 和超過 1 TiB 記憶體；工作程序累計消耗超過 12,000 vCPU 小時與近 50,000 RAM-GiB 小時。引擎 jillclimb 通過工程師挑選的近乎全部 JavaScript 測試；在 99,162 項測試中，通過率進度依序為：57 分鐘時 8%、2.5 小時時 41%、3 小時時 59%、9.5 小時時 97%、45.5 小時時 98%，最終達到 100%。OpenAI 特別註明，最終成果包含多款模型的工作，早期分數也是估計值。
 
 工程師意外發現，代理能在軟體不斷演進時持續作出穩定的架構決策，而不是讓架構逐漸腐化或堆出脆弱的軟體層。OpenAI 表示，這種程度的表現是先前模型尚未展現過的。
 
