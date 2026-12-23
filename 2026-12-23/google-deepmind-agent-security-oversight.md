@@ -5,9 +5,12 @@ date: 2026-12-23
 author: Anamarija Pogorelec
 layout: post
 permalink: /2026-12-23/google-deepmind-agent-security-oversight.html
+image: /2026-12-23/og-google-deepmind-agent-security-oversight.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-23</div>
+
+![](/ai-articles/2026-12-23/og-google-deepmind-agent-security-oversight.png)
 
 **原文連結：** [Google DeepMind adds security checks between AI agents and their actions](https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/)
 
