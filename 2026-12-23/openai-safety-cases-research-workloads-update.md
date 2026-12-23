@@ -5,9 +5,12 @@ date: 2026-12-23
 author: OpenAI
 layout: post
 permalink: /2026-12-23/openai-safety-cases-research-workloads-update.html
+image: /2026-12-23/og-openai-safety-cases-research-workloads-update.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-23</div>
+
+![](/ai-articles/2026-12-23/og-openai-safety-cases-research-workloads-update.png)
 
 **原文連結：** [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update/)
 
