@@ -6,12 +6,9 @@ author: Henry Griner
 layout: post
 permalink: /2026-12-23/four-people-thousand-ai-teams.html
 image: /2026-12-23/og-four-people-thousand-ai-teams.png
-image: /2026-12-23/og-four-people-thousand-ai-teams.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-23</div>
-
-![](/ai-articles/2026-12-23/og-four-people-thousand-ai-teams.png)
 
 ![](/ai-articles/2026-12-23/og-four-people-thousand-ai-teams.png)
 
