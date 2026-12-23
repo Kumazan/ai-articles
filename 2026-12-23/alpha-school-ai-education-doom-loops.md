@@ -5,9 +5,12 @@ date: 2026-12-23
 author: Benjamin Riley（The Verge）
 layout: post
 permalink: /2026-12-23/alpha-school-ai-education-doom-loops.html
+image: /2026-12-23/og-alpha-school-ai-education-doom-loops.png
 ---
 
 <div class="hero-badge">The Verge · 2026-12-23</div>
+
+![](/ai-articles/2026-12-23/og-alpha-school-ai-education-doom-loops.png)
 
 **原文連結：** [Alpha School promises to supercharge kids’ education. It’s sending some into a ‘doom loop.’](https://www.theverge.com/features/1055139/no-human-in-the-loop)
 
