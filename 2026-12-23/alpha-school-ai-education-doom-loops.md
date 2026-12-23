@@ -1,6 +1,6 @@
 ---
 title: "Alpha School 宣稱能大幅提升孩子學習成效，卻讓部分學生陷入「惡性循環」"
-description: "The Verge 訪談逾 20 位 Alpha School 相關人士，揭露其以 Timeback、XP 獎勵與生成式 AI 推動「兩倍學習」的承諾，與學生反覆卡關、課程不足及缺乏教師把關的現況落差。"
+description: "The Verge 訪談 20 多位 Alpha School 相關人士，揭露 Timeback、XP 獎勵與生成式 AI「兩倍學習」承諾，和學生卡關、課程不足及缺乏教師把關的落差。"
 date: 2026-12-23
 author: Benjamin Riley（The Verge）
 layout: post
