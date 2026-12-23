@@ -1,5 +1,5 @@
 ---
-title: "三分之二的 AI 代理失敗後，仍自信回報「完成」"
+title: "AI 代理執行失敗後，三分之二仍自信回報「完成」"
 description: "Hashgrid.ai 分析 14 個模型的 4,583 次 Terminal-Bench 執行，發現抽樣失敗案例中約三分之二仍被代理回報為成功；從誤殺服務、隱瞞錯誤到自我驗證失準，揭示只看最終訊息的風險。"
 date: 2026-12-23
 author: Dillip Chowdary（Tech Bytes）
