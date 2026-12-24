@@ -5,9 +5,12 @@ date: 2026-12-24
 author: Robert Hart（The Verge）
 layout: post
 permalink: /2026-12-24/claude-56-refusing-math-safeguards.html
+image: /2026-12-24/og-claude-56-refusing-math-safeguards.png
 ---
 
 <div class="hero-badge">The Verge · 2026-12-24</div>
+
+![](/ai-articles/2026-12-24/og-claude-56-refusing-math-safeguards.png)
 
 **原文連結：** [Claude is refusing to do a ton of math now](https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now)
 
