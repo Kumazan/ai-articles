@@ -5,9 +5,12 @@ date: 2026-12-24
 author: Richard MacManus（Latent Space）
 layout: post
 permalink: /2026-12-24/openai-persistent-mode-skydive-dots.html
+image: /2026-12-24/og-openai-persistent-mode-skydive-dots.png
 ---
 
 <div class="hero-badge">Latent Space · 2026-12-24</div>
+
+![](/ai-articles/2026-12-24/og-openai-persistent-mode-skydive-dots.png)
 
 **原文連結：** [OpenAI Best Practices for Persistent Mode, Skydive and Dots](https://latent.space/p/openai-agentic-modes/)
 
