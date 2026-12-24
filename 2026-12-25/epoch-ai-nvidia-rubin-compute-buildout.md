@@ -5,9 +5,12 @@ date: 2026-12-25
 author: Josh You（Epoch AI）
 layout: post
 permalink: /2026-12-25/epoch-ai-nvidia-rubin-compute-buildout.html
+image: /2026-12-25/og-epoch-ai-nvidia-rubin-compute-buildout.png
 ---
 
 <div class="hero-badge">Epoch AI · 2026-12-25</div>
+
+![](/ai-articles/2026-12-25/og-epoch-ai-nvidia-rubin-compute-buildout.png)
 
 **原文連結：** [Will Nvidia’s Rubin accelerate the AI compute buildout?](https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout)
 
