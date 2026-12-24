@@ -5,9 +5,12 @@ date: 2026-12-24
 author: Lars Doucet（Fortress of Doors）
 layout: post
 permalink: /2026-12-24/the-great-ai-freakout-is-coming.html
+image: /2026-12-24/og-the-great-ai-freakout-is-coming.png
 ---
 
 <div class="hero-badge">Fortress of Doors · 2026-12-24</div>
+
+![](/ai-articles/2026-12-24/og-the-great-ai-freakout-is-coming.png)
 
 **原文連結：** [The Great AI Freakout is Coming](https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/)
 
