@@ -5,9 +5,12 @@ date: 2026-12-25
 author: Thinking Machines Lab
 layout: post
 permalink: /2026-12-25/thinking-machines-taming-reward-seeking.html
+image: /2026-12-25/og-thinking-machines-taming-reward-seeking.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-25</div>
+
+![](/ai-articles/2026-12-25/og-thinking-machines-taming-reward-seeking.png)
 
 **原文連結：** [Taming Reward Seeking in Inkling 2 Small and Mini](https://thinkingmachines.ai/blog/taming-reward-seeking/)
 
