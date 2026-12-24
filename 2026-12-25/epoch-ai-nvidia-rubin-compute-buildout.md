@@ -1,6 +1,6 @@
 ---
 title: "Nvidia Rubin 能加速 AI 算力擴張嗎？Epoch AI 拆解銷量、規格與實測落差"
-description: "Epoch AI 估算 Nvidia 上季售出約 20 萬顆 Rubin GPU，帳面 FP8 算力相當於 3.5 顆 GB300，但受限記憶體頻寬，推論性價比僅增約 20%，實測成熟度將決定明年算力成長是 2 倍還是 3.5 倍。"
+description: "Epoch AI 估算 Nvidia 上季售出約 20 萬顆 Rubin GPU，FP8 算力等於 3.5 顆 GB300，但受限記憶體頻寬，推論性價比僅多約 20%，實測表現決定明年算力增速。"
 date: 2026-12-25
 author: Josh You（Epoch AI）
 layout: post
@@ -39,9 +39,11 @@ AI 晶片長期以來進步神速，隨著晶片商推陳出新，每隔兩年[�
 
 如需更多資料與方法論細節，請參閱我們的 [AI Chip Sales explorer](https://epoch.ai/data/ai-chip-sales?view=graph&tab=h100_equivalents&designerSelect=nvidia)，以及專門針對 [Rubin 的方法論章節](https://epoch.ai/data/ai-chip-sales-documentation/methodology#rubin)。
 
-我們估算 Nvidia 在截至 2026 年 10 月 25 日的財季中，約售出 20 萬顆 Rubin GPU（中位數為 21 萬顆，信賴區間為 17 萬至 24 萬顆）<sup>[4]</sup>。若以 8-bit（FP8）浮點運算能力換算，20 萬顆 Rubin 相當於將近 180 萬顆 Hopper H100 GPU（簡稱 H100e），亦即 Nvidia 在 2022 至 2023 年間的旗艦 GPU。整體而言，我們認為 Nvidia 上一季共出貨約 570 萬 H100e（原文圖表呈現自 2022 年 1 月至 2026 年 10 月按 Ampere、Hopper、Blackwell、Rubin 世代區分的單季出貨量，該季總量升至約 570 萬 H100e，其中 Rubin 占約 180 萬 H100e），較前一季成長近 40%。由於 Nvidia 主要出貨對象是中介商，而非最終部署硬體的 AI 公司或雲端業者，因此在 10 月 25 日當下，實際已交到終端客戶手中的 Rubin 數量，會明顯低於該季售出的 20 萬顆<sup>[5]</sup>。
+我們估算 Nvidia 在截至 2026 年 10 月 25 日的財季中，約售出 20 萬顆 Rubin GPU（中位數為 21 萬顆，信賴區間為 17 萬至 24 萬顆）<sup>[4]</sup>。若以 8-bit（FP8）浮點運算能力換算，20 萬顆 Rubin 相當於將近 180 萬顆 Hopper H100 GPU（簡稱 H100e），亦即 Nvidia 在 2022 至 2023 年間的旗艦 GPU。整體而言，我們認為 Nvidia 上一季共出貨約 570 萬 H100e，較前一季成長近 40%。由於 Nvidia 主要出貨對象是中介商，而非最終部署硬體的 AI 公司或雲端業者，因此在 10 月 25 日當下，實際已交到終端客戶手中的 Rubin 數量，會明顯低於該季售出的 20 萬顆<sup>[5]</sup>。
 
-由於 Nvidia 並未公開 Rubin GPU 的實際出貨顆數，我們根據其財報營收數據與 Rubin 售價估算來回推出貨量。Nvidia 揭露，上一財季 Vera Rubin 平台貢獻了近 [200 億美元](https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/NVDA-F3Q27-Quarterly-Presentation.pdf)營收<sup>[6],[7]</sup>。這 200 億美元屬於系統層級營收，因此不能直接用 200 億美元除以單顆晶片價格來估算顆數。
+*（原文圖表呈現 2022 年 1 月至 2026 年 10 月按 Ampere、Hopper、Blackwell、Rubin 世代區分的 Nvidia 單季 H100e 出貨堆疊長條圖，截至 2026 年 10 月財季總量升至約 570 萬 H100e，其中 Rubin 占約 180 萬 H100e。）*
+
+由於 Nvidia 並未公開 Rubin GPU 的實際出貨顆數，我們根據其財報營收資料與 Rubin 售價估算來回推出貨量。Nvidia 揭露，上一財季 Vera Rubin 平台貢獻了近 [200 億美元](https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/NVDA-F3Q27-Quarterly-Presentation.pdf)營收<sup>[6],[7]</sup>。這 200 億美元屬於系統層級營收，因此不能直接用 200 億美元除以單顆晶片價格來估算顆數。
 
 為了估算實際晶片數量，我們首先依照 Nvidia 整體資料中心業務的營收結構，假設 Rubin 營收中有 20% 來自網路設備（networking），剩下 160 億美元則屬於非網路的 Rubin 營收，也就是 Nvidia 財報所稱的「運算（compute）」營收。多數 Rubin GPU 預期是以每櫃 72 顆 GPU 的 NVL72 機櫃形式出貨<sup>[8]</sup>。[分析師估算](https://epoch.ai/data/ai-chip-sales-documentation/methodology#rubin)，一套 Rubin NVL72 機櫃對客戶的報價約為 750 萬至 780 萬美元，平均每顆 GPU 超過 10 萬美元（不過這對多數買家而言[高估了實際成本](https://x.com/SemiAnalysis_/status/2057878550049370340)），而 GPU 晶片本身的價格為 5.5 萬美元。在扣除網路設備成本、大型買家（就採購量而言占 Nvidia 客戶大宗）可能享有的折扣，以及部分非由 Nvidia 銷售的零組件後，我們推估 Nvidia 每顆 Rubin GPU 可認列的運算營收約為 7.5 萬美元（合理區間介於 6.5 萬至 8.65 萬美元之間）<sup>[9]</sup>。將 160 億美元的 Rubin 相關運算營收除以 7.5 萬美元，即可得出約 21 萬顆 Rubin GPU 的出貨量。
 
@@ -60,9 +62,7 @@ Rubin 相較於前幾代 Nvidia 晶片是一次重大躍進；在多項核心指
 
 在當今前沿 AI 模型訓練最常用的 FP8 精度下<sup>[10]</sup>，Rubin 的峰值規格高達 17.5 PFLOP/s（每秒 17.5 千兆次浮點運算），是 Blackwell GB300 的 3.5 倍、H100 的約 8.8 倍<sup>[11]</sup>。在前述出貨量估算中，我們便是以 FP8 規格將每顆 Rubin 折算為 8.8 H100e。然而，換成其他數值格式時，Rubin 的領先幅度就會縮小：在 4-bit（FP4）精度下（常見於推論，且正逐漸變得可用於[訓練](https://thinkingmachines.ai/blog/end-to-end-4-bit-training/)），Rubin 僅領先 GB300 約 2.3 倍；在 16-bit 精度下，更只領先 1.6 倍<sup>[12]</sup>。
 
-想整合不同數值格式的效能表現，常見做法是採用美國出口管制所使用的指標——總處理效能（Total Processing Performance，TPP）<sup>[註]</sup>。TPP 的算式是將晶片每秒運算次數乘以該數值格式的位元精度，再取所有格式中的最高值。依此標準衡量，Rubin 相對 GB300 的優勢縮減為 2.3 倍，不如單看 FP8 原始算力那麼懸殊，但仍相當於 8.8 顆 H100<sup>[13]</sup>。
-
-（註：關於 FP4、FP8 與 TPP 跨世代衡量的討論，可參見 [IFP 報告附錄](https://ifp.org/should-the-us-sell-hopper-chips-to-china/#appendix-3-on-measuring-performance-across-generations-of-chips-fp4-vs-fp8-flop-s-vs-tpp)。）
+想整合不同數值格式的效能表現，常見做法是採用美國出口管制所使用的[總處理效能（Total Processing Performance，TPP）指標](https://ifp.org/should-the-us-sell-hopper-chips-to-china/#appendix-3-on-measuring-performance-across-generations-of-chips-fp4-vs-fp8-flop-s-vs-tpp)。TPP 的算式是將晶片每秒運算次數乘以該數值格式的位元精度，再取所有格式中的最高值。依此標準衡量，Rubin 相對 GB300 的優勢縮減為 2.3 倍，不如單看 FP8 原始算力那麼懸殊，但仍相當於 8.8 顆 H100<sup>[13]</sup>。
 
 下表整理原文圖表與註腳中，依 H100、GB200、GB300 與 Rubin 順序對照的單卡算力、TPP 與記憶體規格：
 
@@ -74,7 +74,7 @@ Rubin 相較於前幾代 Nvidia 晶片是一次重大躍進；在多項核心指
 | HBM 記憶體容量（GB） | 80 | 186 | 288 | 288 |
 | HBM 記憶體頻寬（TB/s） | ~3.4 | 8 | 8 | 19.2 |
 
-*註：H100 16-bit 為 0.989 PFLOP/s；GB200 在 4-bit、8-bit、16-bit 下 TPP 均為 40 PFLOP/s × bits（換算 4-bit 為 10 PFLOP/s）。數據彙整自原文圖表說明與註腳 13。*
+*註：H100 16-bit 為 0.989 PFLOP/s；GB200 在 4-bit、8-bit、16-bit 下 TPP 均為 40 PFLOP/s × bits（換算 4-bit 為 10 PFLOP/s）。資料彙整自原文圖表說明與註腳 13。*
 
 ### 記憶體容量與頻寬
 
@@ -101,7 +101,7 @@ Rubin 相較於前幾代 Nvidia 晶片是一次重大躍進；在多項核心指
 | 每百萬瓦 HBM 容量（TB） | 63 | 101 | 148 | 111 |
 | 每百萬瓦 HBM 頻寬（TB/s） | ~2,600 | 4,400 | 4,100 | 7,400 |
 
-*註：機櫃功耗僅計入機櫃本體，不含資料中心層級的 IT 與廠務設施額外耗電。數據彙整自原文圖表說明與註腳 15。*
+*註：機櫃功耗僅計入機櫃本體，不含資料中心層級的 IT 與廠務設施額外耗電。資料彙整自原文圖表說明與註腳 15。*
 
 單看 FP8 規格，Rubin 的性價比與能源效率相較 Blackwell 大致雙雙翻倍，與 Nvidia 過去數代產品的演進節奏一致，顯示 AI 晶片效能的進步並未放緩。然而，由於 Rubin 在記憶體容量與頻寬的增幅小於純算力增幅，改以記憶體指標來檢視時，它的性價比與能效優勢就沒那麼亮眼：單位美元與單位瓦數所換得的記憶體容量雙雙不增反減，而頻寬優勢也比純算力溫和得多。
 
@@ -111,7 +111,7 @@ Rubin 相較於前幾代 Nvidia 晶片是一次重大躍進；在多項核心指
 
 在訓練端，Nvidia 自家公布的 MLPerf [基準測試結果](https://developer.nvidia.com/blog/?p=125323)顯示，以 FP8 精度預訓練 DeepSeek-V3 時，Rubin 的單卡效能僅比 GB300 高出 2 倍<sup>[17]</sup>；在其他模型與工作負載類型上，Rubin 相對 GB300 的領先幅度甚至滑落至僅剩 1.4 倍<sup>[18]</sup>。雖然這些實測遠低於理論上相對 GB300 的 3.5 倍優勢，但早期基準測試往往會低估新晶片的最終潛力。新世代晶片的訓練效能通常會隨軟體堆疊成熟而持續改善——例如 SemiAnalysis 就曾發現，H100 的訓練效能在 2024 年一整年間提升了 [34% 至 57%](https://newsletter.semianalysis.com/p/h100-vs-gb200-nvl72-training-benchmarks)。因此，理論上的 3.5 倍或許略顯樂觀，但等平台成熟之後，仍有可能成為合理近似值。
 
-在 [SemiAnalysis](https://newsletter.semianalysis.com/p/vera-rubin-nvl72-agentic-inference) 的代理式推論基準（[InferenceX](https://inferencex.semianalysis.com/infx/inference)）中，Rubin 則大幅甩開 GB300：在服務 DeepSeek-V4 Pro 且維持每秒每用戶 75 至 100 token 的速度時，單卡產出的 token 數可達 GB300 的 2.2 至 4.8 倍，而且在更高的輸出速度下，Rubin 的領先幅度還會進一步拉大<sup>[19]</sup>。由於 Rubin 相對 Blackwell 的吞吐量優勢會隨 token 互動速度（interactivity）劇烈變化<sup>[20]</sup>，這組數據解讀起來並不容易——合適的倍率在某種程度上取決於使用者有多重視更快的回應速度。拿單一「標準」的每用戶輸出速度來評比未必公平，因為 Blackwell 與 Rubin 各自在經濟上最划算的服務速度點可能根本不同<sup>[21]</sup>。
+在 [SemiAnalysis](https://newsletter.semianalysis.com/p/vera-rubin-nvl72-agentic-inference) 的代理式推論基準（[InferenceX](https://inferencex.semianalysis.com/infx/inference)）中，Rubin 則大幅甩開 GB300：在服務 DeepSeek-V4 Pro 且維持每秒每用戶 75 至 100 token 的速度時，單卡產出的 token 數可達 GB300 的 2.2 至 4.8 倍，而且在更高的輸出速度下，Rubin 的領先幅度還會進一步拉大<sup>[19]</sup>。由於 Rubin 相對 Blackwell 的吞吐量優勢會隨 token 互動速度（interactivity）劇烈變化<sup>[20]</sup>，這組結果解讀起來並不容易——合適的倍率在某種程度上取決於使用者有多重視更快的回應速度。拿單一「標準」的每用戶輸出速度來評比未必公平，因為 Blackwell 與 Rubin 各自在經濟上最划算的服務速度點可能根本不同<sup>[21]</sup>。
 
 另一方面，Epoch 自家建構的[推論效能指標（Inference Performance Index，IPI）](https://epoch.ai/publications/inference-performance-index)——依據 FLOP/s 與記憶體規格來建立晶片在代理式推論場景的效能模型——評估一顆 Rubin 約相當於 2.2 顆 GB300，這比 InferenceX 測出的領先幅度溫和許多<sup>[22],[23]</sup>。若再代入前述系統層級售價估算，Rubin 每美元僅比 GB300 多提供約 20% 的 IPI 效能<sup>[24]</sup>。
 
@@ -151,8 +151,8 @@ Rubin 相較於前幾代 Nvidia 晶片是一次重大躍進；在多項核心指
 12. 根據 [SemiAnalysis](https://newsletter.semianalysis.com/p/vera-rubin-extreme-co-design-an-evolution?open=false#%C2%A7rubin) 的分析，Nvidia 在設計 Rubin 時刻意優先強化 FP4 與 FP8 效能而非 16-bit 效能，預期多數訓練與推論都將轉向更低位元的數值格式（這也是長期的歷史[趨勢](https://epoch.ai/data-insights/training-precision)）。
 13. H100 在 16-bit 可達 0.989 PFLOP/s、8-bit 可達 1.979 PFLOP/s，TPP 為 15.8 PFLOP/s × bits。GB300 在 4-bit 可達 15 PFLOP/s，TPP 為 60 PFLOP/s × bits；其 8-bit 與 16-bit 換算出的 TPP 較低，均為 40 PFLOP/s × bits。Blackwell 世代較早期的 GB200 在 4-bit、8-bit 與 16-bit 下的 TPP 都是 40 PFLOP/s × bits，因此 Rubin 在 TPP 上相對 GB200 的優勢，與在 8-bit FLOP/s 上相對 GB200／GB300 的優勢一樣，都是 3.5 倍。
 14. 記憶體容量與記憶體頻寬都取決於 AI 晶片上的高頻寬記憶體（HBM）。容量用來存放模型權重、啟動值（activations）——當整個模型能塞進單台伺服器時，訓練與推論都會更有效率——以及推論階段的 KV cache；頻寬則決定這些資料能以多快速度傳輸。容量與頻寬的最佳比例因工作負載而異，且可能隨時間演變：近年來頻寬相對於容量的比重正在[持續拉高](https://newsletter.semianalysis.com/p/long-live-the-short-king-why-4-hi)，一方面出於技術考量，另一方面則是因為記憶體晶圓漲價與供應吃緊，使得堆高容量成本高昂。
-15. 系統售價均採用上市初期的整套系統估價：2023 年 DGX 8×H100 伺服器為 [27 萬美元](https://epoch.ai/data/ai-chip-sales-documentation/methodology)（單卡 3.4 萬美元）；72 卡 GB200 NVL72 機櫃採用 [SemiAnalysis 估算的 320 萬至 350 萬美元](https://epoch.ai/data/ai-chip-sales-documentation/methodology)中點 335 萬美元（單卡 4.65 萬美元）；GB300 NVL72 依據[報導的 370 萬至 400 萬美元](https://www.datacenterdynamics.com/en/news/apple-to-spend-1bn-on-nvidia-gb300-nvl72-systems-report/)取 385 萬美元（單卡 5.35 萬美元）；Rubin NVL72 則根據分析師[估算](https://epoch.ai/data/ai-chip-sales-documentation/methodology#rubin)並針對大客戶折扣粗略下修為 700 萬美元（單卡 9.7 萬美元）。功耗數據採用：8×H100 為 [10.2 kW](https://docs.nvidia.com/dgx/dgxh100-user-guide/introduction-to-dgxh100.html)（單卡 1,275 W）、GB200 NVL72 為 [132 kW](https://www.hpe.com/psnow/doc/a50009224enw.html?jumpid=in_pdp-psnow-qs)（單卡 1,830 W）、GB300 NVL72 為 [140 kW](https://www.trendforce.com/presscenter/news/20250318-12522.html)（單卡 1,940 W）、Rubin NVL72 為 [187 kW](https://dam-cdn.nvd.orangelogic.com/AssetLink/56p68o47y6f1yucpubl0ump1c0aif422.pdf)（單卡 2,597 W）。上述數字僅含機櫃本身功耗，未計入資料中心層級的[額外 IT 與廠務設施耗電](https://epoch.ai/data-insights/gpus-power-usage-in-ai-data-centers)。
-16. GB300 的 FP8 FLOP/s 與 GB200 相同，但因配備更大容量記憶體而定價較高，因此單純以 FLOP 為基準比較時，數據上會略顯失真。
+15. 系統售價均採用上市初期的整套系統估價：2023 年 DGX 8×H100 伺服器為 [27 萬美元](https://epoch.ai/data/ai-chip-sales-documentation/methodology)（單卡 3.4 萬美元）；72 卡 GB200 NVL72 機櫃採用 [SemiAnalysis 估算的 320 萬至 350 萬美元](https://epoch.ai/data/ai-chip-sales-documentation/methodology)中點 335 萬美元（單卡 4.65 萬美元）；GB300 NVL72 依據[報導的 370 萬至 400 萬美元](https://www.datacenterdynamics.com/en/news/apple-to-spend-1bn-on-nvidia-gb300-nvl72-systems-report/)取 385 萬美元（單卡 5.35 萬美元）；Rubin NVL72 則根據分析師[估算](https://epoch.ai/data/ai-chip-sales-documentation/methodology#rubin)並針對大客戶折扣粗略下修為 700 萬美元（單卡 9.7 萬美元）。功耗數字採用：8×H100 為 [10.2 kW](https://docs.nvidia.com/dgx/dgxh100-user-guide/introduction-to-dgxh100.html)（單卡 1,275 W）、GB200 NVL72 為 [132 kW](https://www.hpe.com/psnow/doc/a50009224enw.html?jumpid=in_pdp-psnow-qs)（單卡 1,830 W）、GB300 NVL72 為 [140 kW](https://www.trendforce.com/presscenter/news/20250318-12522.html)（單卡 1,940 W）、Rubin NVL72 為 [187 kW](https://dam-cdn.nvd.orangelogic.com/AssetLink/56p68o47y6f1yucpubl0ump1c0aif422.pdf)（單卡 2,597 W）。上述數字僅含機櫃本身功耗，未計入資料中心層級的[額外 IT 與廠務設施耗電](https://epoch.ai/data-insights/gpus-power-usage-in-ai-data-centers)。
+16. GB300 的 FP8 FLOP/s 與 GB200 相同，但因配備更大容量記憶體而定價較高，因此單純以 FLOP 為基準比較時，結果會略顯失真。
 17. Rubin 與 Hopper 之間缺乏直接同場實測，但 Blackwell 看來確實兌現了它在 FLOP/s 上的 H100e 規格：Blackwell GB200 在 Llama 3.1 405B 預訓練中[跑出](https://developer.nvidia.com/blog/nvidia-blackwell-delivers-up-to-2-6x-higher-performance-in-mlperf-training-v5-0/)單卡相當於 H100 2.2 倍的效能，僅略低於 8-bit 帳面 2.5 倍優勢；幾個月後，GB200 在同一基準達到 H100 的 [3.2 倍、GB300 更達到 4.2 倍](https://developer.nvidia.com/blog/nvidia-blackwell-enables-3x-faster-training-and-nearly-2x-training-performance-per-dollar-than-previous-gen-architecture/)，但這是建立在轉用 4-bit 精度的前提下。
 18. 相較推論，預訓練通常更偏向算力受限（compute-bound）而非記憶體受限；不過強化學習（RL）需要生成大量長序列 rollout，其硬體特性可能更接近代理式推論。
 19. 推算自 [InferenceX](https://inferencex.semianalysis.com/) 的[結果圖表](https://substackcdn.com/image/fetch/$s_!zMPG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fac2da106-c1f2-4c85-ab6c-858908f06c05_2048x1322.png)：以總擁有成本（TCO）每美元計算，Rubin 在每秒每用戶 75 token 時領先 Blackwell 1.4 倍，在 100 tps/user 時領先 3.1 倍；再乘以 SemiAnalysis 估算的每 GPU 小時 TCO 比值（Rubin 為 3.61 美元、GB300 為 2.31 美元）即得單卡吞吐倍率。到了 170 tps/user 時，Rubin 領先超過 60 倍，但這應解讀為「Rubin 讓過去做不到的高互動速度變得可行」。
