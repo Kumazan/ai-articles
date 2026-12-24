@@ -5,9 +5,12 @@ date: 2026-12-24
 author: Fermion Research
 layout: post
 permalink: /2026-12-24/neutrino-2-frontier-26b-reasoning.html
+image: /2026-12-24/og-neutrino-2-frontier-26b-reasoning.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-24</div>
+
+![](/ai-articles/2026-12-24/og-neutrino-2-frontier-26b-reasoning.png)
 
 **原文連結：** [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)
 
