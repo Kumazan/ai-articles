@@ -17,7 +17,7 @@ image: /2026-12-24/og-neutrino-2-frontier-26b-reasoning.png
 ## 摘要
 
 - Fermion Research 正式推出 **Neutrino-2**，將 Thinking Machines Lab 旗下 26.4B 參數的迴圈式推理模型（looped reasoning model）Inkling-2-Mini 壓縮 11 倍至僅 **4.8 GB**（較 19.5 GB 官方釋出版縮小 4 倍），在九項推理、數學、程式設計、工具呼叫與多語基準測試中保留高達 **98.8%** 的官方版準確率（平均 86.97% 對比 88.01%）。
-- 針對最容易在低位元量化下產生誤差累積的迴圈架構，Neutrino-2 保留完整推理迴圈，並以 **16.8 分／GB**（MMLU-Pro 與 GPQA-Diamond 平均值除以模型體積）創下開源模型最高智慧密度；在全部 11,689 道評測題中實現 **0 次重複鬼打牆迴圈**，甚至以 4.8 GB 體積在同套評測中以 87.0% 勝過 113.6 GB 的 16-bit Qwen4-35B-A3B（86.4%）。
+- 針對最容易在低位元量化下產生誤差累積的迴圈架構，Neutrino-2 保留完整推理迴圈，並以 **16.8 分／GB**（MMLU-Pro 與 GPQA-Diamond 平均值除以模型體積）創下開源模型最高智慧密度；在全部 11,689 道評測題中達成 **0 次重複迴圈**，甚至以 4.8 GB 體積在同套評測中以 87.0% 勝過 113.6 GB 的 16-bit Qwen4-35B-A3B（86.4%）。
 - 透過從頭打造的 Metal 4、ARM64 NEON 與 CUDA 融合式（fused）sub-2-bit kernel 直接在暫存器內解碼權重，加上僅 131 MB 的客製化 speculative decoding（推測解碼）draft head，Neutrino-2 在無風扇 16 GB Apple M5 MacBook Air 上可達 **102.1 tok/s** 持續吞吐（數學推理 80.5 tok/s、單步峰值 150 tok/s、不掛 draft head 為 44.4 tok/s），純 CPU 模式也能跑出 17.3 tok/s，單張 NVIDIA H100 在 batch 288 下則可達 **2,073 tok/s**。
 - 同步推出的 **Fermion-KV** KV-cache 壓縮演算法，讓 Neutrino-2 在 16 GB MacBook Air 上跑滿 **131,072 tokens** 上下文時，總記憶體佔用僅需 **6.3 GB**（compact 模式，KV cache 僅佔 0.85 GB），在 65K 上下文下比未壓縮 FP16 的 prefill 快 1.85 倍、decode 快 1.35 倍；在 H100 vLLM 測試中對 Qwen3-8B 的吞吐量亦比標準 BF16 提升 1.1 至 2.2 倍。
 - Fermion 同時開源零相依性的本機代理介面 **Fermion Collider**（Apache-2.0），支援自訂 Python 工具與 MCP 伺服器；Neutrino-2 模型權重則採 **Fermion Community License 1.1** 釋出，研究、教育、個人使用以及年營收與募資皆低於 100 萬美元的新創公司皆可免費使用。
@@ -83,7 +83,7 @@ image: /2026-12-24/og-neutrino-2-frontier-26b-reasoning.png
 
 目前沒有任何其他 sub-2-bit 釋出模型能保留更高的準確率。Neutrino-2 以 98.8% 寫下基礎模型準確率保留的新高，而且贏得乾乾淨淨。其他 sub-2-bit 模型要嘛靠禁用特定 token 來硬壓重複迴圈，要嘛在伺服器推論環境裡又把權重解壓回 56 GB 到 112 GB。就連官方 model card 也提醒原模型可能會陷入冗長推理迴圈；但 Neutrino-2 直接從壓縮後的 4.8 GB 權重執行，跑完全部 11,689 道測試題沒有出現任何一次迴圈。
 
-> **圖 3 · Sub-2-Bit 準確率保留排行**：比較各款 sub-2-bit 釋出模型經過驗證的基礎模型基準保留率（排除 top-1 token 一致率與單一基準子集指標）。Neutrino-2 以 4.8 GB 達成 98.8% 居首，領先於相同九項套件測得的 Majorana-1（98.3%）、依其官方 16 項基準回報的 Bonsai 2.5 27B（97.4%），以及同套九項評測的 LookAtMyQuant v4（93.6%）。標註「官方回報」者係採用各廠商自行發布的評測套件。
+> **圖 3 · Sub-2-Bit 準確率保留排行**：比較各款 sub-2-bit 釋出模型經過驗證的基礎模型基準保留率（排除 top-1 token 一致率與單一基準子集指標）。Neutrino-2 以 4.8 GB 達成 98.8% 居首，領先於相同九項套件測得的 Majorana-1（98.3%）、依其官方 16 項基準回報的 Bonsai 2.5 27B（97.4%），以及同套九項評測的 LookAtMyQuant v4（93.6%）。標註「官方回報」者採用各廠商自行公布的評測套件。
 
 下表依序列出各款 sub-2-bit 模型的體積與基礎模型準確率保留率：
 
@@ -168,7 +168,7 @@ Neutrino-2 直接整合進 `fermion-research`。只要一行 `pip install -U fer
 
 Collider 100% 在你的本機運行：不需要 API key、沒有遙測回傳、不用訂閱費。它把整套技術堆疊的優勢集結起來：BFCL 工具呼叫達 78.1%（高於官方釋出版）、靠 draft head 在無風扇 MacBook Air 跑破 100 tok/s，以及僅用 6.3 GB 記憶體撐起完整 131K 上下文，在 16 GB 筆電上仍留出約 9.7 GB 給其他日常應用程式。
 
-Collider 開箱即附均衡預設值（medium 推理力道、上限 16,384 輸出 tokens 並依力道調整 4,096 tokens 的思考預算、自動思考收斂加上內建的思考迴圈熔斷器，以及依上下文自動切換的 `--kv auto | compact | fp16`；若需深度推理只要傳入 `--effort high`）。由於 Collider 採 Apache-2.0 完全開源且刻意設計為模組化架構，工程團隊可以檢視代理迴圈的每一行程式碼，自由掛載自訂 Python 工具（`--tool-module`）或 MCP 伺服器（`--mcp-config`），直接在上面建構私有的領域專屬代理。
+Collider 開箱即提供均衡預設值（medium 推理力道、上限 16,384 輸出 tokens 並依力道調整 4,096 tokens 的思考預算、自動思考收斂加上內建的思考迴圈熔斷器，以及依上下文自動切換的 `--kv auto | compact | fp16`；若需深度推理只要傳入 `--effort high`）。由於 Collider 採 Apache-2.0 完全開源且刻意設計為模組化架構，工程團隊可以檢視代理迴圈的每一行程式碼，自由掛載自訂 Python 工具（`--tool-module`）或 MCP 伺服器（`--mcp-config`），直接在上面建構私有的領域專屬代理。
 
 ```bash
 $ pip install -U fermion-research
@@ -238,12 +238,12 @@ Neutrino-2 權重採 **Fermion Community License 1.1** 釋出；Fermion Collider
 
 ## 數據亮眼背後：看懂 Sub-2-Bit 推理壓縮的真正突破與隱藏門檻
 
-Neutrino-2 之所以在社群引發熱議，關鍵不只是「把 26B 壓到 4.8 GB」這個數字，而是它點出過去低位元量化始終跨不過的三道工程門檻：**迴圈架構的誤差累積、通用推論框架反解壓造成的頻寬浪費，以及長上下文被 KV cache 吃光記憶體的現實**。只要三件事少做一件，小於 5 GB 的推理模型在真實開發流程裡就會淪為玩具。把權重量化、融合式 Metal/CUDA/NEON kernel、專屬 speculative decoding head 與 KV-cache 壓縮打包成同一條垂直整合管線，才是這篇發布真正值得推論工程師借鏡的地方。
+Neutrino-2 之所以在社群引發熱議，關鍵不只是「把 26B 壓到 4.8 GB」這個數字，而是它點出過去低位元量化始終跨不過的三道工程門檻：**迴圈架構的誤差累積、通用推論框架反解壓造成的頻寬浪費，以及長上下文被 KV cache 吃光記憶體的現實**。只要三件事少做一件，小於 5 GB 的推理模型在真實開發流程裡就會淪為玩具。把權重量化、融合式 Metal/CUDA/NEON kernel、專屬 speculative decoding head 與 KV-cache 壓縮打包成同一條垂直整合管線，才是這次發表真正值得推論工程師借鏡的地方。
 
 不過，拆開亮眼的基準成績單，仍有幾個容易被行銷敘事淡化的前提值得冷靜檢視：
 
-- **高難度科學推理仍最先反映量化折損**：雖然九項平均保留率高達 98.82%，但仔細看 Table 2，GPQA-Diamond 仍從官方版的 85.61% 下滑至 78.79%（掉了 6.82 個百分點，保留率 92.03%），IFEval strict 也下滑了 3.33 個百分點。對需要高度嚴密知識推理或複雜多條件格式約束的任務，sub-2-bit 壓縮並不是零代價；多數分數拉平其實來自 MATH-500、GSM8K 等已接近飽和的基準。
+- **高難度科學推理仍最先反映量化折損**：雖然九項平均保留率高達 98.82%，但仔細看上方的九項基準表，GPQA-Diamond 仍從官方版的 85.61% 下滑至 78.79%（掉了 6.82 個百分點，保留率 92.03%），IFEval strict 也下滑了 3.33 個百分點。對需要高度嚴密知識推理或複雜多條件格式約束的任務，sub-2-bit 壓縮並不是零代價；多數分數拉平其實來自 MATH-500、GSM8K 等已接近飽和的基準。
 - **「智慧密度（pts/GB）」與跨架構對比的框架效應**：拿開啟 `B=30,000` 思考預算的迴圈推理模型去比對 Mistral-Large-3 675B 等非推理模型，或與不同評測套件上的廠商自報數字並列，視覺上極具衝擊力，但實際上是在用推論階段算力（test-time compute）換取權重體積。當推理鏈拉長時，使用者付出的代價會從記憶體轉移到總生成時間與 token 消耗量；此外，BFCL 只計入單輪 function calling，距離真實多輪、高狀態相依的代理工作負載仍有落差。
-- **商業模式的核心在「推論執行環境鎖定」而非純粹開源**：Neutrino-2 採 Fermion Community License 1.1，對年營收或募資超過 100 萬美元的企業設下商業授權門檻；真正開放原始碼（Apache-2.0）的是外層代理工具 Collider，而最快、最具資料中心成本優勢的 Hopper/Blackwell kernel 則完全閉源專有，連公開釋出的 Metal/NEON 也是預編譯二進位檔。這種「社區權重＋開源外殼＋專有高速 kernel」的策略相當務實，但企業團隊在導入前必須先盤點供應商鎖定風險與跨硬體（尤其是尚未最佳化的 M1/M2 與其他 GPU）的遷移成本。
+- **商業模式的核心在「推論執行環境鎖定」而非純粹開源**：Neutrino-2 採 Fermion Community License 1.1，對年營收或募資超過 100 萬美元的企業設下商業授權門檻；真正開放原始碼（Apache-2.0）的是外層代理工具 Collider，而最快、最具資料中心成本優勢的 Hopper/Blackwell kernel 則完全閉源專有，連公開釋出的 Metal/NEON 也是預編譯二進位檔。這種「社群權重＋開源外殼＋專有高速 kernel」的策略相當務實，但企業團隊在導入前必須先盤點供應商鎖定風險與跨硬體（尤其是尚未最佳化的 M1/M2 與其他 GPU）的遷移成本。
 
 對正在打造本機或私有部署代理系統的開發者來說，Neutrino-2 與 Fermion-KV 釋放了一個明確訊號：端側 AI 的瓶頸已經從「能不能把模型塞進記憶體」，正式轉向「能不能在 16 GB 筆電上同時撐住長上下文、工具呼叫與可接受的互動延遲」。如果後續獨立開源的 Fermion-KV 能在 vLLM 與主流開源模型上重現文中的記憶體與吞吐表現，這項 KV 壓縮技術對整個產業的長遠影響，很可能會比 Neutrino-2 單一壓縮權重本身還要更大。
