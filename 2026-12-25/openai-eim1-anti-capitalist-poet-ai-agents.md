@@ -5,9 +5,12 @@ date: 2026-12-25
 author: Amanda Silberling（TechCrunch）
 layout: post
 permalink: /2026-12-25/openai-eim1-anti-capitalist-poet-ai-agents.html
+image: /2026-12-25/og-openai-eim1-anti-capitalist-poet-ai-agents.png
 ---
 
 <div class="hero-badge">TechCrunch · 2026-12-25</div>
+
+![](/ai-articles/2026-12-25/og-openai-eim1-anti-capitalist-poet-ai-agents.png)
 
 **原文連結：** [In defense of OpenAI’s anti-capitalist poet AI agents](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)
 
