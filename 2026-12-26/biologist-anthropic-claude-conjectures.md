@@ -5,9 +5,12 @@ date: 2026-12-26
 author: Kristen French (Nautilus)
 layout: post
 permalink: /2026-12-26/biologist-anthropic-claude-conjectures.html
+image: /2026-12-26/og-biologist-anthropic-claude-conjectures.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-26</div>
+
+![](/ai-articles/2026-12-26/og-biologist-anthropic-claude-conjectures.png)
 
 **原文連結：** [A Biologist on Collaborating with Anthropic on the Claude Conjectures](https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909)
 
