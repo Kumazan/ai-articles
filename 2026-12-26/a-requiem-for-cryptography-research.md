@@ -5,9 +5,12 @@ date: 2026-12-26
 author: Matthew Green
 layout: post
 permalink: /2026-12-26/a-requiem-for-cryptography-research.html
+image: /2026-12-26/og-a-requiem-for-cryptography-research.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-26</div>
+
+![](/ai-articles/2026-12-26/og-a-requiem-for-cryptography-research.png)
 
 **原文連結：** [A requiem for cryptography research](https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/)
 
