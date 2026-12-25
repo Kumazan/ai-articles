@@ -5,9 +5,12 @@ date: 2026-12-25
 author: Alex Balashov
 layout: post
 permalink: /2026-12-25/getting-started-with-open-models.html
+image: /2026-12-25/og-getting-started-with-open-models.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-25</div>
+
+![](/ai-articles/2026-12-25/og-getting-started-with-open-models.png)
 
 **原文連結：** [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
 
