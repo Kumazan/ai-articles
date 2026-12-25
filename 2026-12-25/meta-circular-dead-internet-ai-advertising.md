@@ -5,9 +5,12 @@ date: 2026-12-25
 author: Jason Koebler（404 Media）
 layout: post
 permalink: /2026-12-25/meta-circular-dead-internet-ai-advertising.html
+image: /2026-12-25/og-meta-circular-dead-internet-ai-advertising.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-25</div>
+
+![](/ai-articles/2026-12-25/og-meta-circular-dead-internet-ai-advertising.png)
 
 **原文連結：** [Meta Has Created a Circular Dead Internet of AI Advertising Hell](https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/)
 
