@@ -5,9 +5,12 @@ date: 2026-12-25
 author: Jason M. Lemkin（SaaStr AI）
 layout: post
 permalink: /2026-12-25/saastr-30-to-21-ai-agents-learnings.html
+image: /2026-12-25/og-saastr-30-to-21-ai-agents-learnings.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-25</div>
+
+![](/ai-articles/2026-12-25/og-saastr-30-to-21-ai-agents-learnings.png)
 
 **原文連結：** [We Went From 30 AI Agents to 21, and 6 Do Most of the Work. Our Top 10 Learnings From a Full Year: The Agents #021](https://cloud.substack.com/p/we-went-from-30-ai-agents-to-21-and)
 
