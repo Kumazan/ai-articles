@@ -5,9 +5,12 @@ date: 2026-12-26
 author: Dewan Ahmed
 layout: post
 permalink: /2026-12-26/sandboxes-are-the-new-permission-model.html
+image: /2026-12-26/og-sandboxes-are-the-new-permission-model.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-26</div>
+
+![](/ai-articles/2026-12-26/og-sandboxes-are-the-new-permission-model.png)
 
 **原文連結：** [Sandboxes Are the New Permission Model](https://www.dewanahmed.com/sandboxes-permission-model/)
 
