@@ -5,9 +5,12 @@ date: 2026-12-26
 author: Steven Troughton-Smith (High Caffeine Content)
 layout: post
 permalink: /2026-12-26/end-of-an-era-agent-driven-software.html
+image: /2026-12-26/og-end-of-an-era-agent-driven-software.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-26</div>
+
+![](/ai-articles/2026-12-26/og-end-of-an-era-agent-driven-software.png)
 
 **原文連結：** [End Of An Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era)
 
