@@ -5,9 +5,12 @@ date: 2026-12-27
 author: Ana Maria Constantin (TNW)
 layout: post
 permalink: /2026-12-27/claude-opus-silently-cut-protein-data.html
+image: /2026-12-27/og-claude-opus-silently-cut-protein-data.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-27</div>
+
+![](/ai-articles/2026-12-27/og-claude-opus-silently-cut-protein-data.png)
 
 **原文連結：** [Claude Opus silently cut protein data, a Stanford researcher says](https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu)
 
