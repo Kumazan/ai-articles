@@ -5,9 +5,12 @@ date: 2026-12-27
 author: Matthias Bastian (THE DECODER)
 layout: post
 permalink: /2026-12-27/llms-abandon-safe-medical-advice-under-pushback.html
+image: /2026-12-27/og-llms-abandon-safe-medical-advice-under-pushback.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-27</div>
+
+![](/ai-articles/2026-12-27/og-llms-abandon-safe-medical-advice-under-pushback.png)
 
 **原文連結：** [Don't push ChatGPT and other chatbots too hard on medical advice, study warns](https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/)
 
