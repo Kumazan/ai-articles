@@ -5,9 +5,12 @@ date: 2026-12-26
 author: Rebecca Bellan (TechCrunch)
 layout: post
 permalink: /2026-12-26/ai-pace-quitting-2026.html
+image: /2026-12-26/og-ai-pace-quitting-2026.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-26</div>
+
+![](/ai-articles/2026-12-26/og-ai-pace-quitting-2026.png)
 
 **原文連結：** [2026 was the year AI pace-quitting became a thing](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)
 
