@@ -5,9 +5,12 @@ date: 2026-12-26
 author: Het Patel (ytimesy)
 layout: post
 permalink: /2026-12-26/bash-only-coding-agent-tools.html
+image: /2026-12-26/og-bash-only-coding-agent-tools.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-26</div>
+
+![](/ai-articles/2026-12-26/og-bash-only-coding-agent-tools.png)
 
 **原文連結：** [Bash is the only tool a coding agent needs](https://ytimesy.com/blog/bash-only)
 
