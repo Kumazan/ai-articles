@@ -5,9 +5,12 @@ date: 2026-12-27
 author: Bart Kolendowski
 layout: post
 permalink: /2026-12-27/biology-is-not-math-verifier-speed-limit.html
+image: /2026-12-27/og-biology-is-not-math-verifier-speed-limit.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-27</div>
+
+![](/ai-articles/2026-12-27/og-biology-is-not-math-verifier-speed-limit.png)
 
 **原文連結：** [Why Biology will not fall to AI (at least not in the way Math did)](https://bartkolendowski.com/writing/biology-is-not-math.html)
 
