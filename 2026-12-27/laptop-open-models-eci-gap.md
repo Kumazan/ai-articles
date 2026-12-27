@@ -77,9 +77,9 @@ image: /2026-12-27/og-laptop-open-models-eci-gap.png
 | GPT-6.3 Astra | OpenAI | 2026-12-11 | 174.8 |
 | GPT-Ada | OpenAI | 2026-12-21 | 177.4 |
 
-若細看各項特定基準測試，前沿模型與小型開源模型（定義為 400 億參數以下）之間的差距其實差異極大。小型開源模型在代理式寫碼與 STEM 推理方面離前沿更近，但在離線世界知識上則明顯落後得多。與此同時，開源權重模型供應商也透過[多 Token 預測（multi-token prediction）](https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model#faster-generation-through-speculative-decoding)、[權重壓縮（weight compression）](https://blog.google/innovation-and-ai/technology/developers-tools/quantization-aware-training-gemma-4/)以及[記憶體效率更高的架構](https://arxiv.org/abs/2505.06708)，讓本機工作流程變得越來越實用。如果這股趨勢持續下去，我們有望在 2027 年中左右（90% 信賴區間為 2027 年 5 月至 11 月），在筆電級大小的開源模型上看到追平 Claude Fable 5 的能力。
+若細看各項特定基準測試，前沿模型與小型開源模型（定義為 400 億參數以下）之間的落差幅度其實非常懸殊。小型開源模型在代理式寫碼與 STEM 推理方面離前沿更近，但在離線世界知識上則明顯落後得多。與此同時，開源權重模型供應商也透過[多 Token 預測（multi-token prediction）](https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model#faster-generation-through-speculative-decoding)、[權重壓縮（weight compression）](https://blog.google/innovation-and-ai/technology/developers-tools/quantization-aware-training-gemma-4/)以及[記憶體效率更高的架構](https://arxiv.org/abs/2505.06708)，讓本機工作流程變得越來越實用。如果這股趨勢持續下去，我們有望在 2027 年中左右（90% 信賴區間為 2027 年 5 月至 11 月），在筆電級大小的開源模型上看到追平 Claude Fable 5 的能力。
 
-*註：Epoch AI 的研究成果採 Creative Commons Attribution（CC BY 4.0）授權，註明來源與作者即可自由使用、散布與重製。*
+*註：Epoch AI 的研究成果採 [Creative Commons Attribution（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/) 授權，註明來源與作者即可自由使用、散布與重製。*
 
 ## 深入解讀這張趨勢圖
 
@@ -103,7 +103,7 @@ image: /2026-12-27/og-laptop-open-models-eci-gap.png
 
 本分析採用截至 2026 年 12 月 21 日的 Epoch Capabilities Index（ECI）基準測試資料。（由於每當有新評測結果加入，ECI 分數都會重新估計，因此本文報告的分數與每年進步分數均以該次重新擬合為準，無法直接與較早的 ECI 快照數值比較。）我們將所有受測模型的整體前沿，與 Epoch 實測過且參數量低於 400 億的開源權重模型進行比較（排除如「Qwen Flash」等僅限私有託管的變體模型）。整體前沿包含 GPT-Ada 這類限制存取的模型；若將其排除，平均落差會從 11.2 個月微調為 11.1 個月。
 
-至於「分析方法與結果」一節中的次級單項基準拆解，我們採用了 Epoch AI 的 [CritPt v2](https://epoch.ai/benchmarks/critpt-v2) 與 [SimpleQA Verified](https://epoch.ai/benchmarks/simple-qa-verified) 資料集，並搭配 Artificial Analysis 的 [Terminal-Bench 4.1](https://artificialanalysis.ai/evaluations/terminalbench-4-1) 與 [FrontierCode 2.0](https://artificialanalysis.ai/evaluations/frontiercode-2-0) 排行榜（快照日期皆為 2026 年 12 月 21 日）。
+至於下方「分析方法與結果」一節中的單項基準拆解，我們採用了 Epoch AI 的 [CritPt v2](https://epoch.ai/benchmarks/critpt-v2) 與 [SimpleQA Verified](https://epoch.ai/benchmarks/simple-qa-verified) 資料集，並搭配 Artificial Analysis 的 [Terminal-Bench 4.1](https://artificialanalysis.ai/evaluations/terminalbench-4-1) 與 [FrontierCode 2.0](https://artificialanalysis.ai/evaluations/frontiercode-2-0) 排行榜（快照日期皆為 2026 年 12 月 21 日）。
 
 ## 分析方法與結果
 
@@ -164,9 +164,9 @@ image: /2026-12-27/og-laptop-open-models-eci-gap.png
 
 我們在 Epoch Capabilities Index 中呈現的是各模型全精度（「原生」）版本於最佳設定下的基準分數，且只要可行，皆直接使用第一方供應商釋出的權重進行獨立評測。整份分析僅納入可供下載的開源權重模型，並排除「Qwen Flash」等私有託管變體。由 Epoch 以外機構計算的第三方排行榜，可能採用不同的評估條件，或依賴未公開的權重檔案。
 
-為了確認把模型塞進筆電所需的量化處理是否會帶來能力損失，我們評測了 Google 官方為 [Gemma 4 31B IT](https://huggingface.co/google/gemma-4-31B-it-qat-w4a16-ct) 提供的 4-bit QAT 權重，以及 llama.cpp 團隊為 [Qwen3.8 27B](https://huggingface.co/lmstudio-community/Qwen3.8-27B-GGUF/blob/5a7da681f60570ab5b439a587e912d2e5eddb582/Qwen3.8-27B-Q4_K_M.gguf) 製作的 4-bit 訓練後量化（PTQ）權重（Qwen 團隊本身不釋出低於 8-bit 精度的量化檢查點）。
+為了確認把模型塞進筆電所需的量化處理是否會帶來能力損失，我們評測了 Google 官方為 [Gemma 4 31B IT](https://huggingface.co/google/gemma-4-31B-it-qat-w4a16-ct) 提供的 4-bit QAT 權重，以及 llama.cpp 團隊為 [Qwen3.8 27B](https://huggingface.co/lmstudio-community/Qwen3.8-27B-GGUF/blob/5a7da681f60570ab5b439a587e912d2e5eddb582/Qwen3.8-27B-Q4_K_M.gguf) 製作的 4-bit 訓練後量化（PTQ）權重（Qwen 團隊本身不釋出低於 8-bit 精度的量化權重檔）。
 
-在 ECI 上，Gemma 4 31B IT 全精度得分為 145.9，4-bit QAT 則為 145.4。Meta 官方為 Muse Glimmer 1.5 提供的 INT4 權重（採量化感知蒸餾［quantization-aware distillation］而非 QAT 製成）得分為 154.7，對比全精度的 156.3，這 1.6 分的差距仍落在兩組分數的誤差不確定範圍內。Qwen3.8 的 4-bit GGUF 版本在上述五項抽樣基準中也未呈現一致的能力折損（第三方量化版本不計入正式 ECI 分數）。
+在 ECI 上，Gemma 4 31B IT 全精度得分為 145.9，4-bit QAT 則為 145.4。Meta 官方為 Muse Glimmer 1.5 提供的 INT4 權重，採用量化感知蒸餾（quantization-aware distillation）而非 QAT 製成，得分為 154.7，對比全精度的 156.3，這 1.6 分的差距仍落在兩組分數的不確定範圍內。Qwen3.8 的 4-bit GGUF 版本在上述五項抽樣基準中也未呈現一致的能力折損（第三方量化版本不計入正式 ECI 分數）。
 
 我們的量化折損結果僅限於這三組正面對照，但整體顯示全精度模型代表量化模型表現的絕對上限，只是在實務上未必每次都能完全觸及。當不同權重格式各自對應不同的推論引擎、平台或硬體時，要單純分離出量化的影響並不容易。
 
@@ -190,6 +190,6 @@ Epoch AI 同步釋出本分析的三份 CSV 原始資料（均更新至 2026 年
 
 第一個迷思是「開源小模型正在追上前沿」。標題裡的「平均落後 11.2 個月」其實是一個把時間攤平後的數字——翻開分析章節就會發現，這道鴻溝並沒有收斂，反而是從 2024 年 1 月的 6.3 個月，一路拉寬到 2026 年 12 月的 16.2 個月（前沿每年多拉開 3.7 個 ECI 分數）。換句話說，筆電端開源模型追趕前沿的相對速度其實正在放慢；之所以開發者體感上覺得「本機模型突然能打了」，是因為前沿能力的絕對基線拉得太高，光是落後一年的水準，加上 38 至 157 tok/s 的生成速度與 256K 上下文，就已經跨過日常寫碼與代理任務的實用門檻。
 
-第二個關鍵洞察藏在單項基準測試的嚴重分化裡。代理式寫碼與 STEM 推理只落後 5 到 7 個月，但 SimpleQA Verified 離線事實記憶卻停留在 2024 年 2 月的水準，落後整整 28.5 個月，而且參數量對數值就解釋了 73% 的得分變異。這給正在設計本機 AI 工作流的工程團隊一個極為務實的架構指引：**別把 30B 等級的本機模型當成離線百科全書，而該把它當成高性價比的「推理與執行核心」，把所有需要精確事實與領域知識的查詢全面外包給 RAG、本機程式碼索引或外部搜尋工具。**只要系統設計順著這個能力分布走，就能避開小模型最致命的記憶短板，同時吃下免 API 費用、零資料外洩與低延遲的紅利。
+第二個關鍵洞察藏在單項基準測試的嚴重分化裡。代理式寫碼與 STEM 推理只落後 5 到 7 個月，但 SimpleQA Verified 離線事實記憶卻停留在 2024 年 2 月的水準，落後整整 28.5 個月，而且參數量對數值就解釋了 73% 的得分變異。這給正在設計本機 AI 工作流的工程團隊一個極為務實的架構指引：**別把 30B 等級的本機模型當成離線百科全書，而該把它當成高性價比的推理與執行核心，把所有需要精確事實與領域知識的查詢全面外包給 RAG、本機程式碼索引或外部搜尋工具**。只要系統設計順著這個能力分布走，就能避開小模型最致命的記憶短板，同時吃下免 API 費用、零資料外洩與低延遲的紅利。
 
 最後值得留意的，是開源權重生態背後的「隱性集中化」。2026 年以來能在 400 億參數級距登頂的只剩 Google、阿里巴巴、Thinking Machines 與 Meta 四家，而且這次 MacBook Pro 實測的高速表現高度仰賴特定推論引擎與專屬量化格式（例如 Splash 搭配 QAT、Meta 自家 `muse-inference` 搭配 INT4 QAD）。對打算把本機模型納入長期開發流程的團隊來說，硬體門檻（48GB 統一記憶體已成 256K 長上下文實戰起跳線）與推論堆疊的相容性，將比單純看排行榜分數更能決定實際落地成敗。
