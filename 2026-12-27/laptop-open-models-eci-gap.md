@@ -5,9 +5,12 @@ date: 2026-12-27
 author: Avery Yen (Epoch AI)
 layout: post
 permalink: /2026-12-27/laptop-open-models-eci-gap.html
+image: /2026-12-27/og-laptop-open-models-eci-gap.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-27</div>
+
+![](/ai-articles/2026-12-27/og-laptop-open-models-eci-gap.png)
 
 **原文連結：** [Frontier AI performance arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
 
