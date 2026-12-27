@@ -5,9 +5,12 @@ date: 2026-12-27
 author: Jeremy Cai
 layout: post
 permalink: /2026-12-27/new-model-decay.html
+image: /2026-12-27/og-new-model-decay.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-27</div>
+
+![](/ai-articles/2026-12-27/og-new-model-decay.png)
 
 **原文連結：** [New Model Decay](https://jeremycai.com/writing/new-model-decay)
 
