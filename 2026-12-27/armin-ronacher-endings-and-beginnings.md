@@ -5,9 +5,12 @@ date: 2026-12-27
 author: Armin Ronacher
 layout: post
 permalink: /2026-12-27/armin-ronacher-endings-and-beginnings.html
+image: /2026-12-27/og-armin-ronacher-endings-and-beginnings.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-27</div>
+
+![](/ai-articles/2026-12-27/og-armin-ronacher-endings-and-beginnings.png)
 
 **原文連結：** [Endings and Beginnings](https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/)
 
