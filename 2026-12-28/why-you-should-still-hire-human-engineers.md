@@ -5,9 +5,12 @@ date: 2026-12-28
 author: Sean Goedecke
 layout: post
 permalink: /2026-12-28/why-you-should-still-hire-human-engineers.html
+image: /2026-12-28/og-why-you-should-still-hire-human-engineers.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-28</div>
+
+![](/ai-articles/2026-12-28/og-why-you-should-still-hire-human-engineers.png)
 
 **原文連結：** [Managers, here's why you should still hire human engineers](https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/)
 
