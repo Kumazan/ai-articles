@@ -5,9 +5,12 @@ date: 2026-12-28
 author: Josh Strange
 layout: post
 permalink: /2026-12-28/pulling-up-the-ladder-locking-down-the-future.html
+image: /2026-12-28/og-pulling-up-the-ladder-locking-down-the-future.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-28</div>
+
+![](/ai-articles/2026-12-28/og-pulling-up-the-ladder-locking-down-the-future.png)
 
 **原文連結：** [Pulling Up the Ladder, Locking Down the Future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
 
