@@ -5,9 +5,12 @@ date: 2026-12-28
 author: JP Caparas (Sulat)
 layout: post
 permalink: /2026-12-28/anthropic-claude-desktop-hidden-device-check.html
+image: /2026-12-28/og-anthropic-claude-desktop-hidden-device-check.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-28</div>
+
+![](/ai-articles/2026-12-28/og-anthropic-claude-desktop-hidden-device-check.png)
 
 **原文連結：** [Anthropic turns off a hidden device check in Claude Desktop](https://news.sulat.com/2026/12/28/claude-desktop-device-check/)
 
