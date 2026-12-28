@@ -5,9 +5,12 @@ date: 2026-12-29
 author: Ana Maria Constantin (TNW)
 layout: post
 permalink: /2026-12-29/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban.html
+image: /2026-12-29/og-geoffrey-hinton-ai-chernobyl-2027-open-weights-ban.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-29</div>
+
+![](/ai-articles/2026-12-29/og-geoffrey-hinton-ai-chernobyl-2027-open-weights-ban.png)
 
 **原文連結：** [Hinton fears an AI ‘Chernobyl’ in 2027 and wants open weights banned](https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban)
 
