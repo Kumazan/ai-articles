@@ -5,9 +5,12 @@ date: 2026-12-28
 author: xlr8harder (SpeechMap.AI)
 layout: post
 permalink: /2026-12-28/speechmap-frontier-labs-flipped-places.html
+image: /2026-12-28/og-speechmap-frontier-labs-flipped-places.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-28</div>
+
+![](/ai-articles/2026-12-28/og-speechmap-frontier-labs-flipped-places.png)
 
 **原文連結：** [The frontier labs have flipped places](https://speechmap.substack.com/p/the-frontier-labs-have-flipped-places)
 
