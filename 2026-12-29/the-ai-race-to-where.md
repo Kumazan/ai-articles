@@ -5,9 +5,12 @@ date: 2026-12-29
 author: Robert Hart (The Verge)
 layout: post
 permalink: /2026-12-29/the-ai-race-to-where.html
+image: /2026-12-29/og-the-ai-race-to-where.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-29</div>
+
+![](/ai-articles/2026-12-29/og-the-ai-race-to-where.png)
 
 **原文連結：** [The AI race to where?](https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win)
 
