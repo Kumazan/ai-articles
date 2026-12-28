@@ -5,9 +5,12 @@ date: 2026-12-29
 author: Matthias Bastian (THE DECODER)
 layout: post
 permalink: /2026-12-29/senior-swe-bench-vague-prompts-coding-agents.html
+image: /2026-12-29/og-senior-swe-bench-vague-prompts-coding-agents.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-29</div>
+
+![](/ai-articles/2026-12-29/og-senior-swe-bench-vague-prompts-coding-agents.png)
 
 **原文連結：** [Vague prompts are holding your AI coding agent back, new benchmark shows](https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/)
 
