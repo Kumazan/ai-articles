@@ -1,6 +1,6 @@
 ---
 title: "Geoffrey Hinton 憂心 2027 年爆發「AI 車諾比」，主張禁止開源權重模型"
-description: "諾貝爾獎得主 Geoffrey Hinton 警告 2027 年恐爆「AI 車諾比」，呼籲比照 FDA 審查模型並禁止公開強大模型權重；Amazon 雲端負責人 Matt Garman 反批核武類比危險。"
+description: "Geoffrey Hinton 警告 2027 年恐爆「AI 車諾比」，主張比照 FDA 審查並禁止開源權重模型；Amazon 雲端負責人 Matt Garman 反批核武類比危險。"
 date: 2026-12-29
 author: Ana Maria Constantin (TNW)
 layout: post
