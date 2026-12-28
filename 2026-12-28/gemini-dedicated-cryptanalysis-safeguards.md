@@ -1,6 +1,6 @@
 ---
-title: "Google DeepMind 為 Gemini 加入專屬密碼分析防護：封鎖破解主流加密與削弱複雜度假設"
-description: "Google DeepMind 宣布在 Gemini Carbon 與 Neon 導入專屬密碼分析防護並更新禁用政策，封鎖破解主流加密與削弱複雜度假設，同時保留後量子遷移、資安防禦與數學驗證空間。"
+title: "Google DeepMind 為 Gemini 加入專屬密碼分析防護：封鎖破解主流加密與削弱密碼學困難度假設"
+description: "Google DeepMind 宣布更新禁止使用政策，並在 Gemini Carbon 與 Neon 導入專屬密碼分析防護，封鎖破解主流加密與削弱密碼學困難度假設，同時保留後量子遷移與防禦空間。"
 date: 2026-12-28
 author: Google DeepMind
 layout: post
@@ -18,26 +18,26 @@ image: /2026-12-28/og-gemini-dedicated-cryptanalysis-safeguards.png
 
 - **AI 加速密碼分析風險**：Google DeepMind 指出，近期密碼分析（cryptanalysis）領域的進展顯示，面對配備 AI 或量子電腦的攻擊者，部分廣泛使用的密碼系統已不如過去認為的那麼安全，而 AI 的投入正迅速放大主流加密遭到破解的風險。
 - **呼應美國 12 月 2 日政府公告與跨界承諾**：此舉銜接美國國家安全局（NSA）、網路安全與基礎設施安全局（CISA）及國家網路總監辦公室（ONCD）於 12 月 2 日發布的公告（敦促各界加速遷移至後量子加密），Google 也已與另外七家 AI 實驗室及網際網路企業共同承諾投入資源支援轉型。
-- **更新禁用政策，比照網路攻擊與 CBRN 規範**：經與資安防禦社群深入討論並與美國政府溝通合作後，Google 將更新《生成式 AI 禁止使用政策》（Generative AI Prohibited Use Policy），比照既有的網路攻擊與化學、生物、放射性或核武（CBRN）濫用限制，更明確禁止利用模型降低廣泛使用之密碼學的安全性。
+- **更新禁用政策，比照網路攻擊與 CBRN 規範**：經與資安防禦社群深入討論並與美國政府溝通合作後，Google 將更新《生成式 AI 禁止使用政策》（Generative AI Prohibited Use Policy），比照既有的網路攻擊與化學、生物、放射性或核武（CBRN）濫用限制，更明確禁止利用模型降低廣泛使用的密碼學安全性。
 - **Gemini Carbon 與 Neon 率先導入三大限制**：防護機制已開始部署於最新版 Gemini 模型（目前為 Carbon 與 Neon），旨在防止 Gemini 被用於破解廣泛使用的密碼系統、削弱密碼學背後的計算困難度假設（hardness assumptions），或以會影響密碼學的方式縮小計算複雜度類別（computational complexity classes）之間的差距。
 - **明確保留防禦性資安與學術研究用途**：Google 強調護欄僅針對極少數特定請求，資安防禦人員仍可持續使用 Gemini 進行後量子密碼學程式碼遷移、透過密碼學函式庫強化軟體、執行安全審查、改寫系統以提升安全性與防禦作業；學界則可繼續用於密碼學與密碼分析演算法的教育和教科書層級學習，以及產生與檢查數學證明（包含像以 AlphaProof Code 形式化驗證 Signal 協定這類工作）與更廣泛的數學和科學研究。
 - **承認雙重用途會帶來誤判並持續調校**：DeepMind 坦言，針對密碼分析這類具雙重用途（dual-use）的操作導入 AI 護欄，偶爾難免出現不必要的拒答，團隊正持續精進防護機制以降低誤判（false positives），並透過 Fairwind Program 等計畫持續與資安防禦人員合作。
 
 <div class="sep">· · ·</div>
 
-2026 年 12 月 27 日 · 類別：Models · 作者：Google DeepMind
+2026 年 12 月 27 日 · 作者：Google DeepMind
 
 **防止 Gemini 被用於破解廣泛使用的密碼系統**
 
-現代密碼學支撐著整個網際網路的安全，從私人通訊、金融系統，到軟體更新與雲端基礎設施，無一不仰賴它的保護。然而，專門研究如何攻擊密碼系統的密碼分析（cryptanalysis）領域近期取得的新進展顯示，面對動用 AI 或量子電腦的攻擊者，部分廣泛使用的密碼系統，其安全性已不如以往所認為的那般穩固。特別是 AI 在密碼分析上的應用，正迅速加劇廣泛使用之密碼學遭到破解的風險。
+現代密碼學支撐著整個網際網路的安全，從私人通訊、金融系統，到軟體更新與雲端基礎設施，無一不仰賴它的保護。然而，專門研究如何攻擊密碼系統的密碼分析（cryptanalysis）領域近期取得的新進展顯示，面對動用 AI 或量子電腦的攻擊者，部分廣泛使用的密碼系統，其安全性已不如以往所認為的那般穩固。特別是 AI 在密碼分析上的應用，正迅速加劇廣泛使用的密碼學遭到破解的風險。
 
 本月稍早，這類進展促使美國國家安全局（National Security Agency，NSA）、網路安全與基礎設施安全局（Cybersecurity and Infrastructure Security Agency，CISA）以及國家網路總監辦公室（Office of the National Cyber Director，ONCD）在 12 月 2 日發布公告，呼籲加速遷移至後量子加密（post-quantum encryption）。我們也與另外七家 AI 實驗室和網際網路企業共同[承諾投入資源](https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/)，協助推動這項關鍵轉型。
 
-在與資安防禦人員進行深入討論並與美國政府溝通合作之後，秉持我們針對網路攻擊及化學、生物、放射性或核武（CBRN）濫用等風險所設立的既有規範，我們將更新《生成式 AI 禁止使用政策》（Generative AI Prohibited Use Policy），更明確規定禁止使用我們的模型來降低廣泛使用之密碼學的安全性。
+在與資安防禦人員深入討論並與美國政府溝通合作之後，秉持我們針對網路攻擊及化學、生物、放射性或核武（CBRN）濫用等風險所設立的既有規範，我們將更新《生成式 AI 禁止使用政策》（Generative AI Prohibited Use Policy），更明確規定禁止使用我們的模型來降低廣泛使用的密碼學安全性。
 
 配合這項政策更新，我們已開始在最新版 Gemini 模型（目前為 Carbon 與 Neon）上部署防護機制，旨在防止 Gemini 被用於破解廣泛使用的密碼系統、削弱密碼學背後的計算困難度假設（hardness assumptions），或以會影響密碼學的方式縮小計算複雜度類別（computational complexity classes）之間的差距。
 
-我們深知穩定且不中斷地存取 Gemini 對開發者與研究人員有多重要。因此，我們格外謹慎地設計這套新護欄，力求將對防禦性資安、教育以及其他科學領域的衝擊降到最低。透過這些作法，我們預期這組護欄只會影響極少數非常特定的請求。
+我們深知穩定且不中斷地存取 Gemini 對開發者與研究人員有多重要。因此，我們格外謹慎地設計這套新防護機制，力求將對防禦性資安、教育以及其他科學領域的衝擊降到最低。透過這些作法，我們預期這組護欄只會影響極少數非常特定的請求。
 
 具體而言，從事網路安全防禦工作的人員，依然可以使用 Gemini 將程式碼遷移至後量子密碼學（post-quantum cryptography），並透過密碼學函式庫強化軟體安全。在密碼學以外的資安應用上，防禦人員也能照常運用 Gemini 保護自家軟體與系統——例如執行資安審查、改寫系統部分程式碼以提升安全性，或是進行防禦性資安作業。
 
