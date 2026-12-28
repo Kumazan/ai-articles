@@ -5,9 +5,12 @@ date: 2026-12-28
 author: Google DeepMind
 layout: post
 permalink: /2026-12-28/gemini-dedicated-cryptanalysis-safeguards.html
+image: /2026-12-28/og-gemini-dedicated-cryptanalysis-safeguards.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-28</div>
+
+![](/ai-articles/2026-12-28/og-gemini-dedicated-cryptanalysis-safeguards.png)
 
 **原文連結：** [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
 
