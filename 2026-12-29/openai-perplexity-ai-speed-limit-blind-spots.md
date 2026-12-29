@@ -5,9 +5,12 @@ date: 2026-12-29
 author: Aditya Mehta (TechCrunch)
 layout: post
 permalink: /2026-12-29/openai-perplexity-ai-speed-limit-blind-spots.html
+image: /2026-12-29/og-openai-perplexity-ai-speed-limit-blind-spots.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-29</div>
+
+![](/ai-articles/2026-12-29/og-openai-perplexity-ai-speed-limit-blind-spots.png)
 
 **原文連結：** [Can a word-guessing game keep AI under control?](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
 
