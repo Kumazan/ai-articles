@@ -5,9 +5,12 @@ date: 2026-12-29
 author: Gaby Del Valle (The Verge)
 layout: post
 permalink: /2026-12-29/pangram-ai-writing-broken-trust.html
+image: /2026-12-29/og-pangram-ai-writing-broken-trust.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-29</div>
+
+![](/ai-articles/2026-12-29/og-pangram-ai-writing-broken-trust.png)
 
 **原文連結：** [The year AI broke our faith in the written world](https://www.theverge.com/tech/1062023/pangram-ai-writing-2026)
 
