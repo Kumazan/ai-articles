@@ -5,9 +5,12 @@ date: 2026-12-29
 author: Reflection AI
 layout: post
 permalink: /2026-12-29/reflection-beam-1-inference-efficiency.html
+image: /2026-12-29/og-reflection-beam-1-inference-efficiency.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-29</div>
+
+![](/ai-articles/2026-12-29/og-reflection-beam-1-inference-efficiency.png)
 
 **原文連結：** [Serving Beam 1.0 inference efficiency](https://reflection.ai/blog/beam-inference-efficiency)
 
