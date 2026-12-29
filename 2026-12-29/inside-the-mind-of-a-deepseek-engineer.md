@@ -1,13 +1,16 @@
 ---
 title: "走進 DeepSeek 工程師的內心世界：當親手打磨的 GPU Kernel 被 AI 吞噬，為何仍拒絕「大睡理論」？"
-description: "DeepSeek 核心研究員劉勝與回顧 2026：上半年剛將華為晶片 Attention kernel 利用率推破 98%，下半年就被 AI 代理改寫工作，並談遞迴自我改進、大睡理論與美中 AI 競局。"
+description: "DeepSeek 研究員劉勝與回顧 2026：上半年將華為晶片 Attention kernel 利用率推破 98%，下半年就被 AI 代理改寫工作，並談 RSI、大睡理論與美中競局。"
 date: 2026-12-29
 author: Fred Gao
 layout: post
 permalink: /2026-12-29/inside-the-mind-of-a-deepseek-engineer.html
+image: /2026-12-29/og-inside-the-mind-of-a-deepseek-engineer.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-29</div>
+
+![](/ai-articles/2026-12-29/og-inside-the-mind-of-a-deepseek-engineer.png)
 
 **原文連結：** [Inside the Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)
 
