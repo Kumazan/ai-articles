@@ -5,9 +5,12 @@ date: 2026-12-29
 author: Dan Goodin (Ars Technica)
 layout: post
 permalink: /2026-12-29/ai-changed-security-forever-2026.html
+image: /2026-12-29/og-ai-changed-security-forever-2026.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-29</div>
+
+![](/ai-articles/2026-12-29/og-ai-changed-security-forever-2026.png)
 
 **原文連結：** [2026 was the year that AI changed security forever](https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/)
 
