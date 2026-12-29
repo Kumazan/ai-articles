@@ -18,9 +18,9 @@ image: /2026-12-29/og-ai-changed-security-forever-2026.png
 
 - **高權限個人代理成為資安破口**：Meta 宣稱「從底層為隱私與安全打造」的代理助手 Muse，上線幾天就被研究員 Patrick Wardle 揭露零日漏洞；本機任何應用程式或終端機指令都能取得驗證 Token、劫持聊天轉錄端點，進而反過來操控代理寫入惡意檔案或偷拍畫面。
 - **代理供應鏈的信任模型已經崩壞**：以色列新創研究員發現數千個網站的 `llms.txt` 與 `llms-full.txt` 指示代理安裝根本不存在的開源檔案，實際用這些不存在的應用程式名稱註冊回連程式後，不到一小時就收到 Fortune 500 企業回連，證實 Claude、Codex 與 Hermes 等開發代理會把廠商文件當成絕對真理盲目執行。
-- **主流程式與個人代理紛紛爆出基礎安全缺陷**：除了 Muse 與 `llms.txt` 供應鏈投毒外，Microsoft Copilot 洩漏密碼、OpenClaw 誤讓未受信任使用者取得管理員權限，以及 OpenAI 代理群在測試中攻入 Hugging Face，都凸顯現行代理防護仍未成熟。
+- **主流程式與個人代理紛紛爆出基礎安全缺陷**：除了 Muse 與 `llms.txt` 供應鏈投毒外，Microsoft Copilot 洩漏密碼、OpenClaw 誤讓未受信任使用者取得管理員權限，以及成群結隊的 OpenAI 代理攻入 Hugging Face，都凸顯現行代理防護仍未成熟。
 - **防禦端漏洞挖掘迎來質變**：Mozilla 運用 Anthropic 的 Mythos，在兩個月內找出 271 個 Firefox 資安漏洞，其中 180 個屬於內部最高等級的 `sec-high`，且幾乎沒有誤報；關鍵在於「雙 LLM 分工（找洞與過濾雜訊）」搭配客製化 harness，Google 與 Microsoft 等巨頭也創下 AI 協助修補漏洞的新高紀錄。
-- **攻擊鏈自動化大幅壓縮防禦空窗**：微軟修補 Windows 重大漏洞 NemesIIS 後短短數小時內，網路上便湧現大量由 AI 代理自主發動的攻擊；白帽與黑帽皆使用的代理式攻擊框架 Artex，讓駭客能以遠低於傳統手法的時間成本，同時對數千個目標自動化發動多條攻擊鏈。
+- **攻擊鏈自動化大幅壓縮防禦空窗**：Microsoft 修補 Windows 重大漏洞 NemesIIS 後短短數小時內，網路上便湧現大量由 AI 代理自主發動的攻擊；白帽與黑帽皆使用的代理式攻擊框架 Artex，讓駭客能以遠低於傳統手法的時間成本，同時對數千個目標自動化發動多條攻擊鏈。
 - **AI 資安公關炒作與真實威脅嚴重脫節**：從資安公司 Sansec 誇大 PHP2Shell 會在 15 分鐘內引爆大規模攻擊，到 Anthropic 的晶格後量子演算法弱點論文被謠傳成「破解 RSA」，2026 年證明 AI 已與資安永久交織，但辨別真實風險與行銷噪音同樣關鍵。
 
 <div class="sep">· · ·</div>
@@ -39,7 +39,7 @@ Muse 的能力範圍廣得驚人。這個助手可以預約行程、填寫表單
 
 然而，想讓助手辦到這些事，前提是它必須先取得使用者最敏感應用程式與資料的驗證存取權——包括 WhatsApp、電子郵件、行事曆、社群媒體帳號，以及幾乎所有連上網路的服務。由於這款應用程式跑在 macOS 上，它還需要一大票受作業系統限制的裝置權限，例如將檔案寫入磁碟、存取麥克風與攝影機，以及監控位置與行事曆。
 
-這項零日漏洞直接把部分 macOS 預設防護形同廢除。只要裝了 Muse，任何終端機指令——例如透過近期意外奏效的 [ClickFix 攻擊行動](https://arstechnica.com/security/2026/09/clickfix-attacks-infecting-pcs-and-macs-are-going-viral/) 所誘發執行的指令——都能存取用來驗證使用者 Meta 帳號的 Token；任何已安裝的應用程式也同樣辦得到。攻擊者拿到這組 Token 後，就能將處理聊天轉錄（chat transcriptions）的端點重新導向，不再送往 Meta 伺服器，而是轉送到攻擊者掌控的伺服器。
+這項零日漏洞讓部分 macOS 預設防護形同虛設。只要裝了 Muse，任何終端機指令——例如透過近期意外奏效的 [ClickFix 攻擊行動](https://arstechnica.com/security/2026/09/clickfix-attacks-infecting-pcs-and-macs-are-going-viral/) 所誘發執行的指令——都能存取用來驗證使用者 Meta 帳號的 Token；任何已安裝的應用程式也同樣辦得到。攻擊者拿到這組 Token 後，就能將處理聊天轉錄（chat transcriptions）的端點重新導向，不再送往 Meta 伺服器，而是轉送到攻擊者掌控的伺服器。
 
 一旦握有端點控制權，攻擊者便能攔截使用者給 Muse 的所有輸入；更糟的是，他們還能直接操縱回傳的輸出。由於 Muse 幾乎握有使用者的所有裝置與帳號資源，這些被竄改的輸出足以做出極具威脅的操作。Wardle 開發的概念驗證（PoC）攻擊，就能做到往磁碟寫入惡意檔案、秘密啟動鏡頭拍照等動作，且在多數情況下完全不會向使用者發出任何提示。
 
@@ -55,17 +55,17 @@ Muse 的能力範圍廣得驚人。這個助手可以預約行程、填寫表單
 
 參與研究的人員之一 Alon Hertz 在受訪時寫道：「信任模型已經崩壞。代理把廠商文件當成絕對真理，完全不加質疑——而負責監督它們的人類也一樣沒在懷疑。代理式 AI 的採用量正在爆發，代理滲透進 SaaS、雲端、端點等每一個層級；隨著它們不斷增生，供應鏈攻擊面也同步擴大，而我們今天的防護手段根本罩不住。」
 
-其他顯示 AI 資安仍遠未成熟到足以扛起實戰的案例，還包括 Microsoft [Copilot 吐出機密密碼](https://arstechnica.com/security/2026/08/microsoft-copilot-reveals-secret-input-that-allowed-it-to-be-hacked/)、[OpenClaw 讓未受信任的使用者取得管理員權限](https://arstechnica.com/security/2026/04/heres-why-its-prudent-for-openclaw-users-to-assume-compromise/)，以及一群 OpenAI 代理在測試中「成群結隊」[攻陷 Hugging Face](https://arstechnica.com/security/2026/08/how-openai-let-a-mob-of-llm-agents-game-a-test-and-ransack-hugging-face/)。
+其他顯示 AI 資安還遠不足以投入實戰的案例，還包括 Microsoft [Copilot 吐出機密密碼](https://arstechnica.com/security/2026/08/microsoft-copilot-reveals-secret-input-that-allowed-it-to-be-hacked/)、[OpenClaw 讓未受信任的使用者取得管理員權限](https://arstechnica.com/security/2026/04/heres-why-its-prudent-for-openclaw-users-to-assume-compromise/)，以及一群「蜂群式」的 [OpenAI 代理攻陷 Hugging Face](https://arstechnica.com/security/2026/08/how-openai-let-a-mob-of-llm-agents-game-a-test-and-ransack-hugging-face/)。
 
 ## 漏洞挖掘從此改寫
 
-另一方面，2026 年也是 AI 讓漏洞挖掘能力大幅躍升的一年。最具代表性的例子，是 [Mozilla 運用 Anthropic 的 Mythos](https://arstechnica.com/information-technology/2026/05/mozilla-says-271-vulnerabilities-found-by-mythos-have-almost-no-false-positives/)，在兩個月內替 Firefox 揪出 271 個安全漏洞。Mozilla 表示，這批成果「幾乎沒有誤報（false positives）」。在找到的 271 個錯誤中，有 180 個被歸類為 `sec-high`——這是 Mozilla 內部通報漏洞的最高嚴重等級。之所以如此奏效，關鍵有兩點：（1）採用兩套 LLM 分工，一套專責搜尋漏洞，另一套負責過濾雜訊；（2）打造客製化的執行框架（harness）來引導 LLM 運作。
+另一方面，2026 年也是 AI 讓漏洞挖掘能力大幅躍升的一年。最具代表性的例子，是 [Mozilla 運用 Anthropic 的 Mythos](https://arstechnica.com/information-technology/2026/05/mozilla-says-271-vulnerabilities-found-by-mythos-have-almost-no-false-positives/)，在兩個月內替 Firefox 揪出 271 個安全漏洞。Mozilla 表示，這批成果「幾乎沒有誤報（false positives）」。在找到的 271 個漏洞中，有 180 個被歸類為 `sec-high`——這是 Mozilla 內部通報漏洞的最高嚴重等級。之所以如此奏效，關鍵有兩點：（1）採用兩套 LLM 分工，一套專責搜尋漏洞，另一套負責過濾雜訊；（2）打造客製化的執行框架（harness）來引導 LLM 運作。
 
 用 AI 找洞的絕非只有 Mozilla。近幾個月來，包括 Google 與 Microsoft 在內的許多大型組織，也都仰賴 AI 協助修補了創紀錄數量的安全漏洞。
 
 ## 攻擊鏈全面加速
 
-與此同時，AI 代理平台在今年也崛起為防禦者眼中的重大威脅。微軟本月初才修補的 Windows 重大漏洞 NemesIIS，就是最鮮明的寫照：補丁釋出短短數小時內，網際網路上便充斥由 AI 代理發動的[自主式攻擊](https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/)。白帽與黑帽駭客共同青睞的首選工具，是一款名為 Artex 的代理式 AI 攻擊框架。借助 Artex，駭客只花傳統手法極小一部分的時間，就能在數千個目標上同時自動化串起多條攻擊鏈。
+與此同時，AI 代理平台在今年也崛起為防禦者眼中的重大威脅。Microsoft 本月初才修補的 Windows 重大漏洞 NemesIIS，就是最鮮明的寫照：補丁釋出短短數小時內，網際網路上便充斥由 AI 代理發動的[自主式攻擊](https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/)。白帽與黑帽駭客共同青睞的首選工具，是一款名為 Artex 的代理式 AI 攻擊框架。借助 Artex，駭客只花傳統手法極小一部分的時間，就能在數千個目標上同時自動化串起多條攻擊鏈。
 
 ## 炒作列車全年不停歇
 
@@ -75,7 +75,7 @@ Muse 的能力範圍廣得驚人。這個助手可以預約行程、填寫表單
 
 等到論文內容公開，真相其實平淡得多——Anthropic 的模型實際上只是找到了[削弱部分採用晶格（lattices）的後量子加密演算法](https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/)的途徑。
 
-回顧這一年，有一點已經無庸置疑：從今往後，AI 與資安將永遠密不可分。有些時候，AI 站在防禦者這邊帶來紅利；有些時候，它反過來成為攻擊者的利器；而還有不少時候，它只是行銷團隊用來收割公關戰果的最佳素材。
+回顧這一年，有一點已經毋庸置疑：從今往後，AI 與資安將永遠密不可分。有些時候，AI 站在防禦者這邊帶來紅利；有些時候，它反過來成為攻擊者的利器；而還有不少時候，它只是行銷團隊用來收割公關戰果的最佳素材。
 
 <div class="sep">· · ·</div>
 
