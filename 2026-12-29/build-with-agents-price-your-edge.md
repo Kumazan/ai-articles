@@ -5,9 +5,12 @@ date: 2026-12-29
 author: Jim C Huang
 layout: post
 permalink: /2026-12-29/build-with-agents-price-your-edge.html
+image: /2026-12-29/og-build-with-agents-price-your-edge.png
 ---
 
 <div class="hero-badge">AI News · 2026-12-29</div>
+
+![](/ai-articles/2026-12-29/og-build-with-agents-price-your-edge.png)
 
 **原文連結：** [Build With Agents, Price Your Edge](https://ldstn.substack.com/p/with-agents-your-code-is-risk-capital)
 
